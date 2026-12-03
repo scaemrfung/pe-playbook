@@ -279,7 +279,7 @@
 
   /* "Updated … MT" stamp: SITE_UPDATED is baked in at commit time (run tools/bake-updated.sh
      before committing), so pages make no GitHub API calls. Empty → page Last-Modified date. */
-  const SITE_UPDATED = "2026-12-02T04:06:43Z";
+  const SITE_UPDATED = "2026-12-03T14:10:41Z";
   window.SITE_UPDATED = SITE_UPDATED;
   (function () {
     var ver = String(SITE_UPDATED || "").replace(/\D/g, "");

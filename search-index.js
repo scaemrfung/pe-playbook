@@ -389,6 +389,7 @@ window.GAME_INDEX = [
 ["Standard Dodgeball","d","standard-dodgeball",""],
 ["Three-Court Dodgeball","d","three-court-dodgeball","Ultimate Warriors"],
 ["Warzone Dodgeball","d","warzone-dodgeball",""],
+["Pin Collect","d","pin-collect",""],
 ["Freeze, go and my own space","k","k1","Kindergarten September [[Jumping Beans]] with two beans only: walking bean and frozen bean. Add jumping bean when most children freeze within 3 seconds. Each child walks to a floor marker. Teach two signals: “Go” means walk. One whistle or clap means “Freeze like a statue.” Practise 5 times."],
 ["Walls, lines and letters","k","k2","Kindergarten September [[Here, There, Everywhere]], walking first, then jogging. Then [[Four Corners]] using four wall letters as the corners. The called corner does 3 jumps, and everyone stays in. Walk the boundary with the class. Point to the cone line. Say: “We stop at the cones, not the wall.”"],
 ["Soft tag: our first tag game","k","k3","Kindergarten September [[Kangaroos and Crocodiles]], walk-tag version. Children who are tagged do 5 jumps and rejoin their team. Play short rounds and change the calls. [[Silly Bananas]] with walking calls only. “Peel” means freeze in a shape."],

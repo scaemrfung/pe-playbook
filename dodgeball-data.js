@@ -2135,5 +2135,83 @@ window.DODGE_GAMES = [
       "House rule still wins over any clip you show for Warzone Dodgeball."
     ],
     "slug": "warzone-dodgeball"
+  },
+  {
+    "id": "pin-collect",
+    "kind": "Team · October / January",
+    "time": "6–8 min",
+    "name": "Pin Collect",
+    "purpose": "Two teams of Runners stay on their own half and throw foam dodgeballs to knock down the other team's pins. Each knockdown earns one bean bag from a supply hoop, which goes into that team's baseline hoop. Knocked pins may be stood back up, and a ball that hits a Runner does not put them out. At the whistle, the team with more bean bags in its hoop wins. Nobody sits out.",
+    "equipment": "Dodge Balls 6\" (foam dodgeballs; add Gator skin, Rhino Skin or Softex if needed): 12 / 24 (10–12 per court); Wooden Pins: 12 / 18, plus 6 more pins from the Bowling Pin Sets (ToysRUs) for 60 students so each of two courts can have 6 pins per side; Hula Hoops - 24\" or Hula Hoops - 30\": 5 / 10 (2 baseline hoops, 1 supply hoop, and 2 sideline re-entry hoops per court); Bean Bags (75 inside / 25 outside): 20 / 40; Pinnies (two colours for 24; four colours, or two colours per court, for 60): 12 + 12 / 30 + 30; Whistle: 1.",
+    "setup": "Divide the gym in half at the centre line. Two even teams of Runners, each in pinnies, start on their own baseline. Set 6 Wooden Pins in a line near each team's baseline, with gaps between pins. Pins stand at least 2 m out from the wall and the stage. Place one hoop on each baseline (the team's collection hoop) and one supply hoop of bean bags on the sideline, where both teams can reach it without crossing the centre line. Put 10–12 foam dodgeballs on the centre line. For the steal variant, put one empty hoop on each sideline as the re-entry spot. Agree: throws stay below the head and are aimed at pins, not people; Freeze on the whistle; Runners may not cross the centre line in the base game.",
+    "play": [
+      "All Runners start on their own baseline. On GO, run to the centre line, take a foam dodgeball, and go back to your half before you throw.",
+      "Stay on your half. Throw or roll to knock down the other team's pins. Do not cross the centre line.",
+      "A knockdown earns one bean bag from the supply hoop, placed in your team's baseline hoop. Standing the pin back up does not take the bean bag away.",
+      "Runners may guard their pins, but they must keep moving in the gaps. Do not stand still directly in front of a pin.",
+      "If a pin is knocked down, a Runner on that side may stand it back up and play on.",
+      "A ball that hits a Runner does not put them out. Play continues. Aim at pins, not people.",
+      "A high throw is a dead ball. Freeze on the whistle. The team with more bean bags in its hoop at the whistle wins.",
+      "Steal variant: one Runner at a time may cross, take one bean bag from the other hoop, and return. If tagged before they get back, they return the bean bag, go to the sideline hoop, do the re-entry task for their grade band, and come straight back in. Soft tag only. Do not throw at the crossing Runner.",
+      "Reset the pins, return extra bean bags to the supply hoop if you start a new period, and play again."
+    ],
+    "g12": "Roll or underhand only, at pins not people. Use 4 pins per side and a closer pin line. Skip the steal variant, or let Runners walk (not run) across one at a time with the teacher watching; a tag is 5 jumping jacks in the sideline hoop, then back in.",
+    "g34": "Underhand or rolled throws at pins (no bouncing). Steal variant: one Runner at a time may cross the centre line, take one bean bag from the other team's hoop, and return to their half. If they are tagged before they get back, they return the bean bag, go to the sideline hoop, do 10 jumping jacks, and come back in. Soft tag on the shoulder or back only. Do not throw a ball at the crossing Runner.",
+    "g56": "Overhand throws allowed, still below the head and at pins. Steal variant as above; the tagged Runner chooses 10 jumping jacks or 10 push-ups, as in the video, then comes back in. Still only one Runner crossing at a time.",
+    "safety": "Foam dodgeballs only. Throws stay below the head and are aimed at pins, not faces. Fetch or stand pins up from the side; no sliding into pins. Defenders keep moving in the gaps. Steal variant: soft tag on the shoulder or back; no throws at the crossing Runner; no tug-of-war over a bean bag. A hit on a Runner is not an out. Freeze on the whistle. Nobody sits out. Check the class medical alert list and ISP supports in the class binder. Follow SPHEReS guidance and school policy.",
+    "outcomes": [
+      {
+        "code": "Physical Education and Wellness · Grade 1 outcome",
+        "look": "Students demonstrate how movement can support different types of physical activity. [PDE1-OI2-GQ2-LO1]"
+      },
+      {
+        "code": "Physical Education and Wellness · Grade 2 outcome",
+        "look": "Students modify movement to improve control and efficiency. [PDE2-OI2-GQ2-LO1]"
+      },
+      {
+        "code": "Physical Education and Wellness · Grade 3 outcome",
+        "look": "Students investigate and demonstrate how elements of movement support physical activity. [PDE3-OI2-GQ2-LO1]"
+      },
+      {
+        "code": "Physical Education and Wellness · Grade 4 outcome",
+        "look": "Students integrate and experiment with elements of movement to support physical activity. [PDE4-OI2-GQ2-LO1]"
+      },
+      {
+        "code": "Physical Education and Wellness · Grade 5 outcome",
+        "look": "Students demonstrate and adapt various movement patterns to enhance skill development. [PDE5-OI2-GQ2-LO1]"
+      },
+      {
+        "code": "Physical Education and Wellness · Grade 6 outcome",
+        "look": "Students adapt and apply movement patterns in controlled and dynamic physical activities. [PDE6-OI2-GQ2-LO1]"
+      },
+      {
+        "code": "Skill focus",
+        "look": "Aims at a pin not a face, follows through low, stands a knocked pin back up, honest about a tag and does the re-entry task right away."
+      },
+      {
+        "code": "Safety",
+        "look": "Foam balls. Throws at pins, below the head. No head shots. Freeze on the whistle."
+      }
+    ],
+    "cues": [
+      "Opposite-foot step. Send below the head, at a pin.",
+      "Eyes on the pin you are aiming at. Follow through low.",
+      "Keep moving in the gaps. Do not camp in front of a pin.",
+      "If a pin falls, stand it up and get back in the game.",
+      "If you are tagged in the steal variant, return the bean bag and do the task right away."
+    ],
+    "variations": [
+      "Grades 1–2 roll or underhand only, at pins not people. Skip the steal variant or walk only, with 5 jumping jacks to come back in.",
+      "Steal variant: only one Runner per team may be across the centre line at a time. Soft tag; no throws at the crossing Runner.",
+      "60 students: run two side-by-side courts of about 30 (15 vs 15), each with its own pins, hoops, balls and supply of bean bags. Keep the two games at least 3 m apart. Same rules. One teacher Freeze stops both courts. If only 18 Wooden Pins are out, add 6 pins from the ToysRUs Bowling Pin Sets so each court still has 6 per side."
+    ],
+    "more": [
+      "Grouping: two even teams of Runners, 10–12 foam dodgeballs, 6–8 minute periods. For 60, two courts of about 30.",
+      "Reset: pins up, balls back to the centre line, Runners on their baseline, then GO.",
+      "Watch for: throws at people instead of pins, defenders standing still in front of a pin, and one student holding every ball.",
+      "House rule still wins over any clip you show for Pin Collect. Teach it as Pin Collect, with all players called Runners.",
+      "Source: PE 4Ever. Video: https://www.youtube.com/watch?v=4UP4UXZPK7U"
+    ],
+    "slug": "pin-collect"
   }
-];
+]
