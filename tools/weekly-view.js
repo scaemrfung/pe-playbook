@@ -106,8 +106,13 @@ module.exports = function weeklyView({ ROOT, W, DETAILS, ALIASES, gameHref, gslu
     const hits = [];
     T.replace(KEY_RE, (m, pre, name, off) => {
       const at = off + pre.length;
-      // a one-word card name that only starts a sentence ("Switch after 30 seconds.") is plain text, not a game
-      if (!/\s/.test(name) && /[.!?]["”’)]*\s+$/.test(T.slice(0, at)) && !/^\s*[(—–]/.test(T.slice(at + name.length))) return m;
+      // a card name that only starts a later sentence is plain text, not a game
+      // (e.g. "Switch after 30 seconds." or "The winner gets one tail. Hand it over — never pull.")
+      // A later "Game — details" / "Game (details)" still counts when it is the line's first game.
+      if (/[.!?]["”’)]*\s+$/.test(T.slice(0, at))) {
+        const firstGame = hits.filter((h) => !h.inParens).length === 0;
+        if (!(firstGame && /^\s*[(—–]/.test(T.slice(at + name.length)))) return m;
+      }
       // a one-word cue in quotes (“Switch!”) is a signal in another game, not a game of its own
       if (!/\s/.test(name) && /[“"‘']$/.test(T.slice(0, at)) && /^[!?.,”"’']/.test(T.slice(at + name.length))) return m;
       const before = T.slice(0, at);

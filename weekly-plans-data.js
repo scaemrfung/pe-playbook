@@ -5,6 +5,14 @@
    to preview another date). No need to mark one as featured. */
 window.WEEKLY_PLANS = [
   {
+    week: "2026-12-07",
+    title: "Dec 7–11 2026 · Co-operative Games Week 14",
+    month: "December 2026",
+    theme: "Co-operative Games",
+    file: "weekly-plans/PE-Weekly-Plan-Dec-7-11-2026-Co-operative-Games-Week-14.docx",
+    note: "Full teaching week · Wed Dec 9 early dismissal (25-minute Hawks & Doves day) · Co-operative Games Week 14 (December W1): Hot Dog Tag, Hoop Pass, Relays and Pass It On, Invent-a-game"
+  },
+  {
     week: "2026-11-30",
     title: "Nov 30–Dec 4 2026 · Tag Games Week 13",
     month: "November 2026",
