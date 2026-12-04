@@ -71,11 +71,17 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function planHTML(plan, lead) {
     var note = plan.note ? '<p class="whats-new-note">' + plan.note + "</p>" : "";
-    var name = (plan.file || "").split("/").pop() || "plan.docx";
+    var actions;
+    if (plan.file) {
+      var name = plan.file.split("/").pop() || "plan.docx";
+      actions = '<a class="whats-new-btn" href="' + esc(plan.file) + '" download="' + esc(name) + '">Download this week\'s plan</a>' +
+        '<a class="whats-new-link" href="weekly-plans.html">All weekly plans</a>';
+    } else {
+      actions = '<a class="whats-new-link" href="weekly-plans.html#week-' + esc(plan.week) + '">See this week</a>' +
+        '<a class="whats-new-link" href="weekly-plans.html">All weekly plans</a>';
+    }
     return (lead || "") + '<p class="whats-new-title">' + plan.title + "</p>" + note +
-      '<p class="whats-new-actions">' +
-      '<a class="whats-new-btn" href="' + esc(plan.file) + '" download="' + esc(name) + '">Download this week\'s plan</a>' +
-      '<a class="whats-new-link" href="weekly-plans.html">All weekly plans</a></p>';
+      '<p class="whats-new-actions">' + actions + "</p>";
   }
   var plans = (window.WEEKLY_PLANS || []).slice().sort(function (a, b) { return String(b.week || "").localeCompare(String(a.week || "")); });
   var SY = window.SCHOOL_YEAR;

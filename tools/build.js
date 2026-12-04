@@ -820,9 +820,14 @@ index = between(index, "this-month", `        <h2 id="this-month-title">${first.
         <p class="note" id="this-month-note" hidden></p>`);
 // static fallback for the "What's New This Week" box: the newest posted plan (home.js picks the current week's)
 const PLANS = (W.WEEKLY_PLANS || []).slice().sort((a, b) => String(b.week).localeCompare(String(a.week)));
-const planFallback = PLANS.length
-  ? `          <p class="whats-new-title">${esc(PLANS[0].title)}</p>
-          <p class="whats-new-actions"><a class="whats-new-btn" href="${esc(PLANS[0].file)}" download>Download the latest plan</a><a class="whats-new-link" href="weekly-plans.html">All weekly plans</a></p>`
+const latestPlan = PLANS.find((p) => p.file) || PLANS[0];
+const planFallback = latestPlan
+  ? (latestPlan.file
+    ? `          <p class="whats-new-title">${esc(latestPlan.title)}</p>
+          <p class="whats-new-actions"><a class="whats-new-btn" href="${esc(latestPlan.file)}" download>Download the latest plan</a><a class="whats-new-link" href="weekly-plans.html">All weekly plans</a></p>`
+    : `          <p class="whats-new-title">${esc(latestPlan.title)}</p>
+          <p class="whats-new-note">${esc(latestPlan.note || "")}</p>
+          <p class="whats-new-actions"><a class="whats-new-link" href="weekly-plans.html">All weekly plans</a></p>`)
   : `          <p class="whats-new-title">No weekly plan posted yet.</p>\n          <p><a href="weekly-plans.html">See weekly plans</a></p>`;
 index = between(index, "whats-new", planFallback);
 outputs["index.html"] = withStaticNav(index, "index.html");
@@ -928,13 +933,16 @@ report.push(`search-index.js: ${SEARCH.length} games (${(outputs["search-index.j
 
 // Downloads page: static list of every weekly plan (+ the newest as the no-JS default for "this week")
 function fillDownloads(html) {
-  const li = (p) => `        <li class="dl-row">
+  const li = (p) => p.file ? `        <li class="dl-row">
           <div class="dl-text"><strong>${esc(p.title)}</strong><span class="meta">${esc(p.note || "")}</span></div>
           <a class="btn" href="${esc(p.file)}" download>Download <span class="dl-fmt">Word</span></a>
+        </li>` : `        <li class="dl-row">
+          <div class="dl-text"><strong>${esc(p.title)}</strong><span class="meta">${esc(p.note || "")}</span></div>
         </li>`;
+  const latest = PLANS.find((p) => p.file) || PLANS[0];
   html = between(html, "dl-plans", PLANS.map(li).join("\n"));
-  html = between(html, "dl-latest", PLANS.length
-    ? `        <p class="meta">Newest plan (with JavaScript on, this shows the plan for the current week):</p>\n        <ul class="dl-list clean">\n${li(PLANS[0])}\n        </ul>` : `        <p class="meta">No weekly plan posted yet.</p>`);
+  html = between(html, "dl-latest", latest
+    ? `        <p class="meta">Newest plan (with JavaScript on, this shows the plan for the current week):</p>\n        <ul class="dl-list clean">\n${li(latest)}\n        </ul>` : `        <p class="meta">No weekly plan posted yet.</p>`);
   return html;
 }
 

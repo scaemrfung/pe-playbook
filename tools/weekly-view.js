@@ -371,7 +371,26 @@ module.exports = function weeklyView({ ROOT, W, DETAILS, ALIASES, gameHref, gslu
     return { html, games: shown.size, days: plan.days.length };
   }
 
-  const weeks = PLANS.filter((p) => p.file && fs.existsSync(path.join(ROOT, p.file))).map((p) => ({ p, r: renderWeek(p) }));
+  function renderNotice(entry) {
+    const wid = `week-${entry.week}`;
+    const html = `<details class="wk-plan" id="${wid}" data-week="${esc(entry.week)}">
+      <summary><span class="wk-title">${esc(entry.title)}</span><span class="wk-sub">${esc(entry.month || "")}</span></summary>
+      <div class="wk-body">
+        <div class="wk-top">
+          <h2>${esc(entry.title)}</h2>
+          <p class="wk-info">${esc(entry.note || "")}</p>
+        </div>
+      </div>
+    </details>`;
+    return { html, games: 0, days: 0 };
+  }
+
+  const weeks = PLANS.filter((p) => p.week).map((p) => {
+    if (p.file && fs.existsSync(path.join(ROOT, p.file))) return { p, r: renderWeek(p) };
+    if (!p.file) return { p, r: renderNotice(p) };
+    warnings.push(`weekly plan ${p.week}: missing file ${p.file}`);
+    return null;
+  }).filter(Boolean);
   const list = weeks.map(({ p }) => `<li><a href="#week-${esc(p.week)}">${esc(p.title)}</a></li>`).join("\n          ");
   const html = `<nav class="panel wk-index no-print" aria-label="Pick a week">
         <h2>Pick a week</h2>

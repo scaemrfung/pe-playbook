@@ -2,15 +2,24 @@
    Newest → oldest. `week` is the Monday of the school week the plan is for (YYYY-MM-DD).
    The home page “What’s New This Week” box picks the plan for the current week by date
    (school-year.js, rolling over on Saturday like Games of the Week; ?today=YYYY-MM-DD
-   to preview another date). No need to mark one as featured. */
+   to preview another date). No need to mark one as featured.
+   A week with no PE (for example concert practice) may omit `file`; the week page
+   shows the note only, with no Word download. */
 window.WEEKLY_PLANS = [
   {
-    week: "2026-12-07",
-    title: "Dec 7–11 2026 · Co-operative Games Week 14",
+    week: "2026-12-14",
+    title: "Dec 14–18 2026 · Co-operative Games Week 14",
     month: "December 2026",
     theme: "Co-operative Games",
-    file: "weekly-plans/PE-Weekly-Plan-Dec-7-11-2026-Co-operative-Games-Week-14.docx",
-    note: "Full teaching week · Wed Dec 9 early dismissal (25-minute Hawks & Doves day) · Co-operative Games Week 14 (December W1): Hot Dog Tag, Hoop Pass, Relays and Pass It On, Invent-a-game"
+    file: "weekly-plans/PE-Weekly-Plan-Dec-14-18-2026-Co-operative-Games-Week-14.docx",
+    note: "Full teaching week · Wed Dec 16 early dismissal (25-minute Hawks & Doves day) · Co-operative Games Week 14 (December W1): Hot Dog Tag, Hoop Pass, Relays and Pass It On, Invent-a-game"
+  },
+  {
+    week: "2026-12-07",
+    title: "Dec 7–11 2026 · Christmas Concert practice week",
+    month: "December 2026",
+    theme: "Christmas Concert practice",
+    note: "This week is Christmas Concert practice week. There is no PE this week."
   },
   {
     week: "2026-11-30",

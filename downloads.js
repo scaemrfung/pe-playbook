@@ -9,10 +9,13 @@
   if (st.kind === "break" || st.kind === "before") week = (SY.weeks || []).find(function (w) { return w.start > today; }) || null;
   if (!week) { box.innerHTML = '<p class="meta">No school this week.</p>'; return; }
   var plan = (window.WEEKLY_PLANS || []).find(function (p) { return p.week === week.monday; });
-  if (plan) {
-    var name = (plan.file || "").split("/").pop();
+  if (plan && plan.file) {
+    var name = plan.file.split("/").pop();
     box.innerHTML = '<ul class="dl-list clean"><li class="dl-row"><div class="dl-text"><strong>' + esc(plan.title) + '</strong><span class="meta">' + esc(plan.note || "") +
       '</span></div><a class="btn" href="' + esc(plan.file) + '" download="' + esc(name) + '">Download <span class="dl-fmt">Word</span></a></li></ul>';
+  } else if (plan) {
+    box.innerHTML = '<p class="meta"><strong>' + esc(plan.title) + '</strong> ' + esc(plan.note || "") +
+      ' <a href="weekly-plans.html#week-' + esc(plan.week) + '">See this week</a></p>';
   } else {
     box.innerHTML = '<p class="tw-warn" role="status">No weekly plan is listed for the week of ' + esc(week.range) + ' yet. Newer plans appear here as soon as they are posted; the newest ones are in the list below.</p>';
   }
