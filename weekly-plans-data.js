@@ -8,11 +8,11 @@
 window.WEEKLY_PLANS = [
   {
     week: "2026-12-14",
-    title: "Dec 14–18 2026 · Co-operative Games Week 14",
+    title: "Dec 14–18 2026 · Big-Group Games Week 15",
     month: "December 2026",
-    theme: "Co-operative Games",
-    file: "weekly-plans/PE-Weekly-Plan-Dec-14-18-2026-Co-operative-Games-Week-14.docx",
-    note: "Full teaching week · Wed Dec 16 early dismissal (25-minute Hawks & Doves day) · Co-operative Games Week 14 (December W1): Hot Dog Tag, Hoop Pass, Relays and Pass It On, Invent-a-game"
+    theme: "Big-Group Games",
+    file: "weekly-plans/PE-Weekly-Plan-Dec-14-18-2026-Big-Group-Games-Week-15.docx",
+    note: "Full teaching week · Wed Dec 16 early dismissal (25-minute Chicken Checkers day) · Big-Group Games Week 15 (December W2): Survivor Tag, Hoop Pass and Chicken Checkers, Low-ball, Medic Dodgeball"
   },
   {
     week: "2026-12-07",
