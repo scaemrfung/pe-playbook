@@ -5,8 +5,8 @@
    Weekly routine: download the docx, run update.py, commit this file + new-games.html. */
 window.NEW_GAMES = {
  "title": "New Games This Week",
- "lastUpdated": "2026-12-15T03:16:23Z",
- "lastUpdatedLabel": "Mon, Dec 14, 2026, 9:16 PM MT",
+ "lastUpdated": "2026-12-15T03:20:30Z",
+ "lastUpdatedLabel": "Mon, Dec 14, 2026, 9:20 PM MT",
  "sourceDoc": {
   "title": "PE Games Library",
   "file": "PE Games Library.docx",
@@ -9851,8 +9851,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 95,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "February",
+   "suggestedMonth": "February",
    "alsoFits": [
     "October",
     "January"
@@ -9929,8 +9929,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 96,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "February",
+   "suggestedMonth": "February",
    "alsoFits": [
     "June"
    ],
@@ -10005,8 +10005,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 97,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "March",
+   "suggestedMonth": "March",
    "alsoFits": [
     "September"
    ],
@@ -10082,8 +10082,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 98,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "January",
+   "suggestedMonth": "January",
    "alsoFits": [
     "September"
    ],
@@ -10159,8 +10159,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 99,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "January",
+   "suggestedMonth": "January",
    "alsoFits": [
     "September"
    ],
@@ -10239,8 +10239,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 100,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "January",
+   "suggestedMonth": "January",
    "alsoFits": [
     "January"
    ],
@@ -10319,8 +10319,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 101,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "January",
+   "suggestedMonth": "January",
    "alsoFits": [
     "September"
    ],
@@ -10398,8 +10398,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 102,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "February",
+   "suggestedMonth": "February",
    "alsoFits": [
     "October"
    ],
@@ -10478,8 +10478,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 103,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "February",
+   "suggestedMonth": "February",
    "alsoFits": [
     "June"
    ],
@@ -10558,8 +10558,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 104,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "March",
+   "suggestedMonth": "March",
    "alsoFits": [
     "January"
    ],
@@ -10638,8 +10638,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 105,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "February",
+   "suggestedMonth": "February",
    "alsoFits": [
     "September"
    ],
@@ -10718,8 +10718,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 106,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "January",
+   "suggestedMonth": "January",
    "alsoFits": [
     "September"
    ],
@@ -10795,8 +10795,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 107,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "February",
+   "suggestedMonth": "February",
    "alsoFits": [
     "October"
    ],
@@ -10875,8 +10875,8 @@ window.NEW_GAMES = {
    "videos": [],
    "order": 108,
    "gradesFrom": "inferred",
-   "unit": "December",
-   "suggestedMonth": "December",
+   "unit": "January",
+   "suggestedMonth": "January",
    "alsoFits": [
     "October"
    ],
