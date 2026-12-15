@@ -329,7 +329,8 @@ window.VIDEOS = [
     "channel": "PhysEdGames",
     "about": "A line of pins. Throw mixed soft objects. Timed round. Everyone throws.",
     "games": [
-      "Skittle Ball"
+      "Skittle Ball",
+      "Knock the Pin"
     ]
   },
   {
@@ -740,7 +741,8 @@ window.VIDEOS = [
     "about": "Pin Knockover is a classic target throwing or rolling game. Two teams match-up on each side of the gym and be the first team to knock over all of the opposing teams pins. Other skills involved are blocking, goaltending, running, underhand, …",
     "games": [
       "Pin Knockover",
-      "Skittle Ball"
+      "Skittle Ball",
+      "Knock the Pin"
     ]
   },
   {
@@ -814,7 +816,8 @@ window.VIDEOS = [
     "channel": "PE Game Changers",
     "about": "Team crossing: the floor is out, cross using only the islands/stepping spots.",
     "games": [
-      "Safe to Shore"
+      "Safe to Shore",
+      "Ice Floe Crossing"
     ]
   },
   {
@@ -896,7 +899,8 @@ window.VIDEOS = [
     "channel": "Prime Coaching Sport",
     "about": "Attackers throw to knock the castle; defenders block.",
     "games": [
-      "Protect the Castle"
+      "Protect the Castle",
+      "Protect the House"
     ]
   },
   {
@@ -934,6 +938,70 @@ window.VIDEOS = [
     "about": "Parachute game: sharks under the chute pull swimmers under; lifeguards rescue.",
     "games": [
       "Sharks and Dolphins (chute)"
+    ]
+  },
+  {
+    "title": "The Ultimate Time-Saving PE Game: End Zone",
+    "url": "https://www.youtube.com/shorts/-z_JlLByzfA",
+    "channel": "PE Buddy",
+    "about": "End Zone game demo, linked from the weekly plans.",
+    "games": [
+      "End Zone Ball"
+    ]
+  },
+  {
+    "title": "3 Simple Group PE Games by Daly Exercise",
+    "url": "https://www.youtube.com/watch?v=hf2o83t-o0g",
+    "channel": "Daly Exercise",
+    "about": "Cone Collector demo, linked from the weekly plans.",
+    "games": [
+      "Fetch Relay"
+    ]
+  },
+  {
+    "title": "3 PE Games to Get your Class Running by Daly Exercise",
+    "url": "https://www.youtube.com/watch?v=43WKN35jXKk",
+    "channel": "Daly Exercise",
+    "about": "Post the Parcel and Pancake Relay demo, linked from the weekly plans.",
+    "games": [
+      "Fetch Relay",
+      "Balance Carry"
+    ]
+  },
+  {
+    "title": "3 Enjoyable Movement Breaks by Daly Exercise",
+    "url": "https://www.youtube.com/watch?v=bN16QYpk1I8",
+    "channel": "Daly Exercise",
+    "about": "Four Corners demo, linked from the weekly plans.",
+    "games": [
+      "Four Corners"
+    ]
+  },
+  {
+    "title": "Physical Education Games - Parachute Game: Popcorn",
+    "url": "https://www.youtube.com/watch?v=8jshG6wjCk4",
+    "channel": "PhysEdGames",
+    "about": "Parachute Popcorn demo, linked from the weekly plans.",
+    "games": [
+      "Parachute popcorn / dome / cat-and-mouse"
+    ]
+  },
+  {
+    "title": "4 PE Games You Can Play in the Classroom by Daly Exercise",
+    "url": "https://www.youtube.com/watch?v=j4wyAe1SHSY",
+    "channel": "Daly Exercise",
+    "about": "Cardboard Balance demo, linked from the weekly plans.",
+    "games": [
+      "Cardboard Balance"
+    ]
+  },
+  {
+    "title": "4 PE Games Using A Ball by Daly Exercise",
+    "url": "https://www.youtube.com/watch?v=lQ-RSM6ACk8",
+    "channel": "Daly Exercise",
+    "about": "Floorball demo, linked from the weekly plans.",
+    "games": [
+      "Floorball"
     ]
   }
 ];

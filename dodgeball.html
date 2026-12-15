@@ -89,11 +89,23 @@
   </footer>
   <script src="chrome.js?v=b869e6e9"></script>
   <script src="dodgeball-data.js?v=edaa140b"></script>
+  <script src="youtube-data.js?v=dfe2c581"></script>
   <script>
     const games = window.DODGE_GAMES || [];
     const index = document.getElementById("game-index");
     const box = document.getElementById("list");
     const q = document.getElementById("dodge-q");
+    // Same "Video." line as the Big-Group cards: clips from youtube-data.js whose games[] names this card.
+    // Protect the king is the dodgeball version of Protect the Castle, so it shows that card's clip.
+    const VIDEO_AS = { "Protect the king": "Protect the Castle" };
+    function videoHtml(name) {
+      const clips = window.VIDEOS || [];
+      const want = [name, VIDEO_AS[name]].filter(Boolean).map((n) => String(n).toLowerCase());
+      const hit = clips.filter((v) => (v.games || []).some((g) => want.includes(String(g).toLowerCase())));
+      if (!hit.length) return "";
+      return `<p class="yt"><strong>Video.</strong> ${hit.map((v) => `<a href="${v.url}" target="_blank" rel="noopener">${v.title}</a> <span class="meta">(${v.channel})</span>`).join(" · ")}</p>
+          <p class="meta">Clips are demos. Our house rules still apply (no elimination, soft tag; dodgeballs stay on the Dodgeball page).</p>`;
+    }
     function hay(g) {
       return [g.name, window.oldNamesFor ? window.oldNamesFor(g.name) : "", g.purpose, g.kind, (g.play || []).join(" "), (g.cues || []).join(" "), (g.more || []).join(" ")].join(" ").toLowerCase();
     }
@@ -117,6 +129,7 @@
           ${g.more && g.more.length ? `<h3>Teaching tips</h3><ul class="clean">${g.more.map((s) => `<li>${s}</li>`).join("")}</ul>` : ""}
           <p><strong>1–2:</strong> ${g.g12}<br><strong>3–4:</strong> ${g.g34}<br><strong>5–6:</strong> ${g.g56}</p>
           <p><strong>Safety:</strong> ${g.safety}</p>
+          ${videoHtml(g.name)}
           <h3>PEW look-fors</h3>
           <ul class="clean">${outs}</ul>
         </article>`;
