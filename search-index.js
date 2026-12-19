@@ -334,6 +334,8 @@ window.GAME_INDEX = [
 ["Loose Caboose","n","loose-caboose",""],
 ["Treasure Run (dodgeball)","n","treasure-run-dodgeball","Maze Dodgeball/Treasure Hunt"],
 ["Flag Tag Swap","n","flag-tag-swap","Uninterrupted Dodgeball"],
+["RPS War (Hoop Hop Showdown)","n","rps-war","Hoop Hop Showdown"],
+["Line Math","n","line-math",""],
 ["Aces","w","warmup-1",""],
 ["Alphabet Soup","w","warmup-2",""],
 ["Backboard Dodge Ball","w","warmup-2a",""],

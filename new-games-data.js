@@ -5,8 +5,8 @@
    Weekly routine: download the docx, run update.py, commit this file + new-games.html. */
 window.NEW_GAMES = {
  "title": "New Games This Week",
- "lastUpdated": "2026-12-15T03:20:30Z",
- "lastUpdatedLabel": "Mon, Dec 14, 2026, 9:20 PM MT",
+ "lastUpdated": "2026-12-19T15:09:48Z",
+ "lastUpdatedLabel": "Sat, Dec 19, 2026, 9:09 AM MT",
  "sourceDoc": {
   "title": "PE Games Library",
   "file": "PE Games Library.docx",
@@ -15,8 +15,8 @@ window.NEW_GAMES = {
   "lastUpdatedLabel": "Mon Nov 9, 2026",
   "updatedBy": "PE Game Ideas (Mondays ~8:30 MT)"
  },
- "latestWeek": "2027-01-18",
- "docWeek": "2027-01-18",
+ "latestWeek": "2027-01-25",
+ "docWeek": "2027-01-25",
  "dedupe": {
   "excluded": 78,
   "note": "Games already on the Big-Group Games page (same game or a close variant) are left off this page."
@@ -74,6 +74,13 @@ window.NEW_GAMES = {
   }
  ],
  "weeks": [
+  {
+   "key": "2027-01-25",
+   "label": "Week of Jan 25, 2027",
+   "count": 2,
+   "addedOn": "2026-12-19",
+   "addedOnLabel": "Sat Dec 19, 2026"
+  },
   {
    "key": "2027-01-18",
    "label": "Week of Jan 18, 2027",
@@ -7052,7 +7059,9 @@ window.NEW_GAMES = {
    "stayIn": true,
    "source": "",
    "notes": [],
-   "links": [],
+   "links": [
+    "https://www.youtube.com/watch?v=DvgqwrT9dq0"
+   ],
    "order": 68,
    "unit": "May",
    "alsoFits": [
@@ -7116,7 +7125,13 @@ window.NEW_GAMES = {
    "g34": "Full lane or full set. Quiet landings. Partner counts.",
    "g56": "Show three quality reps. Add a half-turn, opposite hand, or a hoop target on the last set.",
    "safetyTail": "No elimination: a sit is a stretch, a jail, a hospital, or a role swap, then back in. Freeze on the whistle. Watch a demo or clip before the first play if you have one.",
-   "videos": [],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=DvgqwrT9dq0",
+     "title": "Quick Game 36 (grades 3-6)",
+     "channel": "PhysEdGames"
+    }
+   ],
    "sources": [],
    "videoNote": "Clips are demos. Our house rules still apply (no elimination, soft tag; dodgeballs stay on the Dodgeball page).",
    "suggestedMonth": "May",
@@ -10939,6 +10954,200 @@ window.NEW_GAMES = {
    "oldNames": [
     "Uninterrupted Dodgeball"
    ]
+  },
+  {
+   "id": "rps-war",
+   "added": "2027-01-25",
+   "addedOn": "2026-12-19",
+   "name": "RPS War (Hoop Hop Showdown)",
+   "source": "Front Range PE",
+   "flag": "stay-in",
+   "stayIn": true,
+   "notes": [],
+   "links": [
+    "https://www.youtube.com/watch?v=hy1tQT_VdBo"
+   ],
+   "sources": [],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=hy1tQT_VdBo",
+     "title": "6 Rock Paper Scissors PE Games | Favorites Kids Beg to Play",
+     "channel": "Front Range PE"
+    }
+   ],
+   "videoNote": "Source demo (RPS War is Game #3 on this clip). The video uses 3 gym mats; our version uses zero mats, with saucer pylons marking the start and end zones. Use the house rules below: nobody sits out.",
+   "order": 109,
+   "gradesFrom": "doc",
+   "unit": "February",
+   "suggestedMonth": "February",
+   "alsoFits": [
+    "December",
+    "March"
+   ],
+   "slot": "10–20",
+   "setup": "For 24 students, set up 2 parallel S-curved lanes of 14 hula hoops each (4 teams of 6, keeping wait times short). Space lanes at least 2 m apart and 2 m away from walls. Mark each team’s start/end zone with 2 saucer pylons behind the first/last hoop. Place 1 bucket beside each team’s start zone and 15 bean bags split between the two opposite end zones of each lane (or in a small pile at each opposing end zone to collect when a player reaches the far side).",
+   "how": [
+    "Practise the Rock, Paper, Scissors cadence together first: “Rock, Paper, Scissors, Show!” (throw on “Show” so there are no late throws).",
+    "On the whistle, the first player from each opposing team begins hopping from hoop to hoop along the lane (two-foot bunny hops or single-foot hops).",
+    "When the two opposing hoppers meet one hoop apart, both stop and play one round of Rock, Paper, Scissors (re-throw on ties).",
+    "Winner: Continues hopping forward along the hoops toward the opposing team’s end zone.",
+    "Loser: Immediately steps out to the side of the hoop path and jogs back to the end of their team’s line.",
+    "Next player: As soon as a teammate loses RPS, the next player in that team’s line starts hopping immediately to meet and stop the advancing opponent.",
+    "Hoop tie rule: If two players step toward the same hoop at the same time, “first foot down keeps it” and the other player steps back one hoop before playing RPS.",
+    "Scoring: A player who reaches the opposing team’s end-zone pylons picks up 1 bean bag, jogs along the outside of the lane back to their own side, drops the bean bag into their team’s bucket, and joins the back of their line. Both teams launch their next players right away.",
+    "Play timed rounds (4–5 minutes), then rotate teams to play a new opponent."
+   ],
+   "ifThis": [],
+   "cues": [],
+   "variations": [
+    "Grades 1–2: Use 10–12 hoops per lane with two-foot bunny hops and soft bent-knee landings; coach “first foot down keeps it” before starting.",
+    "Grades 3–4: Full 14-hoop S-curve with two-foot hops or alternating-foot hops; emphasize quick launches so the advancing player has to win multiple matchups.",
+    "Grades 5–6: Single-foot hopping only (switch feet halfway) or add a rule that every player must high-five the next teammate before launching.",
+    "60 students (our adaptation): Run 4 parallel lanes of 14 hoops across the gym (56 hoops total: 35 × 30\" hoops + 21 × 24\" hoops), forming 8 teams of 7–8 students. Give each lane 15 bean bags and 2 buckets, with at least 2 m spacing between lanes and returning runners always jogging along the outside of their own lane."
+   ],
+   "tips": [
+    "With about 60: Run 4 parallel lanes of 14 hoops across the gym (56 hoops total: 35 × 30\" hoops + 21 × 24\" hoops), forming 8 teams of 7–8 students. Give each lane 15 bean bags and 2 buckets, with at least 2 m spacing between lanes and returning runners always jogging along the outside of their own lane."
+   ],
+   "roundEnds": "Play timed rounds (4–5 minutes), then rotate teams to play a new opponent. Nobody sits out: a player who loses RPS jogs back to the end of their team’s line and hops again.",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "hops from hoop to hoop with soft landings, plays Rock, Paper, Scissors fairly on “Show”, and steps out of the hoop path to jog back to the line."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 1 outcome",
+     "look": "Students demonstrate how movement can support different types of physical activity. [PDE1-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students demonstrate teamwork and support participation in a variety of physical activities. [PDE2-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students identify and demonstrate how teamwork supports positive interactions during physical activity. [PDE3-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students connect and demonstrate how teamwork enhances participation in physical activity. [PDE4-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 5 outcome",
+     "look": "Students demonstrate how collaboration influences physical activity. [PDE5-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 6 outcome",
+     "look": "Students analyze and apply conflict resolution in physical activity. [PDE6-OI2-GQ3-LO1]"
+    }
+   ],
+   "safety": "Keep all lanes at least 2 m apart and 2 m away from walls and the stage. Enforce “first foot down keeps the hoop” and remind students to step into the open floor inside each hoop, never onto the plastic rim, to prevent slipping. Returning players must step completely out of the hoop path and jog back along the outside margin of their lane. Waiting teammates stay behind their saucer-pylon start line until it is their turn to hop. Stop signal: one sharp whistle blow means freeze immediately, hands on knees, eyes on the teacher. Check the class medical alert list and ISP supports in the class binder. Follow SPHEReS guidance and school policy.",
+   "equipment": "Hula Hoops - 30\": 28 / 35; Hula Hoops - 24\": 0 / 21; Bean Bags (75 inside/25 outside): 30 / 60 (15 per lane as scoring tokens); Buckets-white/orange: 4 / 8 (1 per team); Pylons - saucer: 8 / 16 (2 per team to mark start/end zones); Whistle: 1 / 1 (24 students / 60 students).",
+   "grades": "1–6",
+   "bestBand": "3–4",
+   "alsoBand": "5–6",
+   "bandWhy": "Hopping a hoop lane and settling a meeting with Rock, Paper, Scissors suits Grades 3–4; Grades 1–2 use fewer hoops and two-foot bunny hops, and Grades 5–6 hop on one foot.",
+   "type": "relay",
+   "typeLabel": "Relays & stations",
+   "section": "Fitness & stations",
+   "sports": "two-foot and single-foot hopping, balance and soft landings, agility, quick decision-making, honest fair play (gymnastics, track and field, invasion footwork), Grades 1–6",
+   "grouping": "whole class · 10–20 minutes",
+   "desc": "Two teams face off from opposite ends of a winding single-file path of 14 hula hoops. One player from each team hops through the hoops toward the other side. When the two opposing hoppers meet one hoop apart, they stop and play one quick round of Rock, Paper, Scissors. The winner keeps hopping toward the opposite end zone to score a bean bag; the loser steps out and jogs to the back of their line while their next teammate launches immediately to intercept. Nobody sits out.",
+   "g12": "Use 10–12 hoops per lane with two-foot bunny hops and soft bent-knee landings; coach “first foot down keeps it” before starting.",
+   "g34": "Full 14-hoop S-curve with two-foot hops or alternating-foot hops; emphasize quick launches so the advancing player has to win multiple matchups.",
+   "g56": "Single-foot hopping only (switch feet halfway) or add a rule that every player must high-five the next teammate before launching.",
+   "oldNames": [
+    "Hoop Hop Showdown"
+   ]
+  },
+  {
+   "id": "line-math",
+   "added": "2027-01-25",
+   "addedOn": "2026-12-19",
+   "name": "Line Math",
+   "source": "PhysEdGames",
+   "flag": "stay-in",
+   "stayIn": true,
+   "notes": [],
+   "links": [
+    "https://www.youtube.com/watch?v=-p6i9SuDh-s"
+   ],
+   "sources": [],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=-p6i9SuDh-s",
+     "title": "Quick Game 33 (grades 1-6)",
+     "channel": "PhysEdGames"
+    }
+   ],
+   "videoNote": "Source demo (PhysEdGames Quick Game 33: Line Math). The video uses printed number cards; our version writes the numbers on whiteboards. Use the house rules below: nobody sits out.",
+   "order": 110,
+   "gradesFrom": "doc",
+   "unit": "January",
+   "suggestedMonth": "January",
+   "alsoFits": [
+    "September"
+   ],
+   "slot": "5–10",
+   "setup": "Mark a starting baseline across one end of the gym with saucer pylons (4–5 team lines for 24 students, spaced evenly across the width). Write the numbers 1, 2, 3, 4, and 5 in large bold print on the 5 whiteboards and prop each whiteboard against a 12\" pylon (use 2 pylons per station if helpful for visibility). Spread the 5 numbered stations across the gym floor at varying distances from the baseline, at least 3 m apart from each other and 2 m away from walls.",
+   "how": [
+    "Students stand in equal single-file lines behind their team’s starting saucer pylon, with the first runner ready.",
+    "Call out a locomotor movement (for example, “Jog,” “Skip,” or “Side-slide”) and a math equation whose answer is 1 to 5 (for example, “2 + 1” or “8 - 6”).",
+    "The first runner in each line solves the equation mentally and travels out to touch the 12\" pylon at the matching numbered station, then returns to the back of their team line.",
+    "If a runner heads to the wrong number, teammates may call out helpful hints so they redirect to the right station before returning.",
+    "As soon as all runners are back behind the baseline, call a new equation for the next runner in each line."
+   ],
+   "ifThis": [],
+   "cues": [],
+   "variations": [
+    "Grades 1–2: Simple addition and subtraction to 5 (e.g., “1 + 2”, “5 - 1”); pair locomotor cues like walking briskly, skipping, galloping, or hopping.",
+    "Grades 3–4: Larger subtraction, basic multiplication/division with answers 1–5 (e.g., “12 ÷ 3”, “15 ÷ 5”, “11 - 7”); vary the starting position (seated, push-up position, facing backward then turning on “Go”).",
+    "Grades 5–6: Two-step mental math with answers 1–5 (e.g., “(3 × 4) - 8”, “25 ÷ 5”, “(18 ÷ 3) - 4”) or wipe and change the 5 whiteboards to numbers 6–10 for Round 2.",
+    "60 students (our adaptation): Set up 10 team lines of 6 students across the full gym baseline (using 12 saucer pylons) and spread the 5 numbered whiteboard stations widely across the far half of the gym (at least 4 m apart). Alternate waves (“Odd lines, go!” then “Even lines, go!”) so at most 5 runners are moving at once and there is zero crowding around any station."
+   ],
+   "tips": [
+    "With about 60: Set up 10 team lines of 6 students across the full gym baseline (using 12 saucer pylons) and spread the 5 numbered whiteboard stations widely across the far half of the gym (at least 4 m apart). Alternate waves (“Odd lines, go!” then “Even lines, go!”) so at most 5 runners are moving at once and there is zero crowding around any station."
+   ],
+   "roundEnds": "As soon as all runners are back behind the baseline, call a new equation for the next runner in each line. Nobody sits out; every student takes a turn.",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "solves the equation, travels with the called movement to the matching numbered station, slows down under control before turning, and keeps heads up."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 1 outcome",
+     "look": "Students demonstrate how movement can support different types of physical activity. [PDE1-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students modify movement to improve control and efficiency. [PDE2-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students investigate and demonstrate how elements of movement support physical activity. [PDE3-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students integrate and experiment with elements of movement to support physical activity. [PDE4-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 5 outcome",
+     "look": "Students demonstrate and adapt various movement patterns to enhance skill development. [PDE5-OI2-GQ2-LO1]"
+    }
+   ],
+   "safety": "Keep all 5 numbered stations at least 3 m apart and at least 2 m away from walls, benches, and the stage. Students touch the 12\" pylon beside the whiteboard with one hand and slow down under control before turning back — no diving, sliding, or grabbing the whiteboards. Keep heads up when crossing paths; use wave starts for groups larger than 30 so stations stay uncrowded. Stop signal: one sharp whistle blow means stop immediately, feet planted, eyes on the teacher. Check the class medical alert list and ISP supports in the class binder. Follow SPHEReS guidance and school policy.",
+   "equipment": "White Bds with markers: 5 / 5 (write one large number, 1–5, on each whiteboard); Pylons -12\": 5 / 10 (1–2 pylons to prop up and mark each numbered whiteboard station); Pylons - saucer: 6 / 12 (mark the starting line for team queues); Whistle: 1 / 1 (24 students / 60 students).",
+   "grades": "1–6",
+   "bestBand": "1–4",
+   "alsoBand": "5–6",
+   "bandWhy": "Solving a quick equation and running to the matching number suits Grades 1–4; Grades 5–6 use multiplication, division and multi-step mental math with varied locomotor patterns.",
+   "type": "loco",
+   "typeLabel": "Locomotor & listen",
+   "section": "Warm-ups & brain breaks",
+   "sports": "sprint starts, deceleration and stopping under control, locomotor patterns (skipping, galloping, hopping, side-sliding), spatial awareness, cross-curricular numeracy, Grades 1–6",
+   "grouping": "whole class · 5–10 minutes",
+   "desc": "Teams line up single-file behind a baseline facing five numbered whiteboard stations (1 to 5) spread out at different distances across the gym. The teacher calls out a mental-math equation whose answer is between 1 and 5. The first runner in each line solves it, travels out to touch the pylon beside the matching number, and returns to the back of their line while teammates can coach them if they head to the wrong number. Nobody sits out.",
+   "g12": "Simple addition and subtraction to 5 (e.g., “1 + 2”, “5 - 1”); pair locomotor cues like walking briskly, skipping, galloping, or hopping.",
+   "g34": "Larger subtraction, basic multiplication/division with answers 1–5 (e.g., “12 ÷ 3”, “15 ÷ 5”, “11 - 7”); vary the starting position (seated, push-up position, facing backward then turning on “Go”).",
+   "g56": "Two-step mental math with answers 1–5 (e.g., “(3 × 4) - 8”, “25 ÷ 5”, “(18 ÷ 3) - 4”) or wipe and change the 5 whiteboards to numbers 6–10 for Round 2."
   }
  ]
 };
