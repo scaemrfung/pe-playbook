@@ -431,6 +431,29 @@ function renderMonth(m) {
     return `<tr><td><strong><a href="${gameHref(r[0])}">${r[0]}</a></strong></td><td>${r[2]}</td><td class="bands-cell">${bands}</td><td>${out}</td></tr>`;
   });
 
+  // January (Basketball): suggested games from New Games (Mr. Fung, Dec 20, 2026). These stay on New Games;
+  // the Big-Group table above keeps its 15 games.
+  const NG_ALIASES = new Set(((W.NEW_GAMES && W.NEW_GAMES.games) || []).flatMap((g) => g.aliases || []));
+  const SUGGESTED_GAMES = {
+    January: [
+      ["sideline-basketball", "Sideline Basketball", "Called numbers run in, shoot, and score for their team."],
+      ["steal-the-beanbag", "Steal the Beanbag", "Dribble to bring beanbags back to the team hoop, then steal from other teams."],
+      ["steal-the-beanbag-shooting-edition", "Steal the Beanbag: Shooting Edition", "Shoot first: a made basket lets you take 2 beanbags, a miss 1."],
+      ["codebreaker-basketball", "Codebreaker Basketball", "Dribble and bounce on the floor markers in the code’s order to earn a beanbag."],
+      ["basketball-blitz", "Basketball Blitz", "Line-relay variation of Hot Shot Basketball: one shot per turn, and a made shot wins that spot for your team."],
+      ["thin-ice-basketball", "Thin Ice Basketball", "Variation of Pin-course dribble: dribble around the pins without knocking them down."],
+    ],
+  };
+  const suggested = SUGGESTED_GAMES[m.name] || [];
+  suggested.forEach(([id]) => { if (!ANCHORS["new-games.html"].has(id) && !NG_ALIASES.has(id)) warnings.push(`${m.name}: suggested game #${id} has no New Games card`); });
+  const suggestedBlock = suggested.length ? `
+      <div class="panel" id="suggested-games">
+        <h2>Suggested games to play</h2>
+        <p class="note">More basketball games for this unit, from <a href="new-games.html?view=month">New Games</a>. Open a game for set-up, equipment and how to play.</p>
+        <ul class="clean">
+          ${suggested.map(([id, name, d]) => `<li><a href="new-games.html#${id}">${name}</a> — ${d}</li>`).join("\n          ")}
+        </ul>
+      </div>` : "";
   const content = `
       <div class="month-head">
         <p class="note month-nav">${nav}</p>
@@ -463,7 +486,7 @@ function renderMonth(m) {
         </table>
         </div>
         <p class="meta see-all no-print"><a href="games.html?month=${m.name}">See all Big-Group games →</a></p>
-      </div>
+      </div>${suggestedBlock}
       ${lessons}
     `;
   return { content, games: rows.length, missingBands, lessons: sec.count };
