@@ -5,8 +5,8 @@
    Weekly routine: download the docx, run update.py, commit this file + new-games.html. */
 window.NEW_GAMES = {
  "title": "New Games This Week",
- "lastUpdated": "2026-12-19T15:09:48Z",
- "lastUpdatedLabel": "Sat, Dec 19, 2026, 9:09 AM MT",
+ "lastUpdated": "2026-12-20T21:56:23Z",
+ "lastUpdatedLabel": "Sun, Dec 20, 2026, 3:56 PM MT",
  "sourceDoc": {
   "title": "PE Games Library",
   "file": "PE Games Library.docx",
@@ -15,8 +15,8 @@ window.NEW_GAMES = {
   "lastUpdatedLabel": "Mon Nov 9, 2026",
   "updatedBy": "PE Game Ideas (Mondays ~8:30 MT)"
  },
- "latestWeek": "2027-01-25",
- "docWeek": "2027-01-25",
+ "latestWeek": "2027-02-01",
+ "docWeek": "2027-02-01",
  "dedupe": {
   "excluded": 78,
   "note": "Games already on the Big-Group Games page (same game or a close variant) are left off this page."
@@ -74,6 +74,13 @@ window.NEW_GAMES = {
   }
  ],
  "weeks": [
+  {
+   "key": "2027-02-01",
+   "label": "Week of Feb 1, 2027",
+   "count": 5,
+   "addedOn": "2026-12-20",
+   "addedOnLabel": "Sun Dec 20, 2026"
+  },
   {
    "key": "2027-01-25",
    "label": "Week of Jan 25, 2027",
@@ -4495,7 +4502,8 @@ window.NEW_GAMES = {
    "source": "Front Range PE",
    "notes": [],
    "links": [
-    "https://www.youtube.com/watch?v=UB0JlTmaSWw&t=110s"
+    "https://www.youtube.com/watch?v=UB0JlTmaSWw&t=110s",
+    "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=130s"
    ],
    "order": 43,
    "unit": "January",
@@ -4558,6 +4566,11 @@ window.NEW_GAMES = {
      "url": "https://www.youtube.com/watch?v=UB0JlTmaSWw&t=110s",
      "title": "7 PE basketball games (Hot Shot Basketball starts at 1:50)",
      "channel": "Front Range Physical Education"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=130s",
+     "title": "6 Fun Elementary Phys Ed BASKETBALL GAMES! (Basketball Blitz variation starts at 2:10)",
+     "channel": "Kid Fitness Challenge"
     }
    ],
    "sources": [],
@@ -4576,12 +4589,19 @@ window.NEW_GAMES = {
    "variations": [
     "Grades 1–2: Lowered hoops or buckets. Put the spots close, about 1–3 m from the targets. No half-court spots (our adaptation).",
     "Grades 3–4: As in the video, with spots no farther than the three-point line.",
-    "Grades 5–6: As in the video. Spots farther out are worth 2 (mark them with a different colour) (our adaptation)."
+    "Grades 5–6: As in the video. Spots farther out are worth 2 (mark them with a different colour) (our adaptation).",
+    "Basketball Blitz (line-relay variation, Kid Fitness Challenge; video: https://www.youtube.com/watch?v=iNuoSO_4r5I&t=130s, about 2:10–3:05): make 6 lines, each behind a pylon with a hula hoop at the end. Spread the poly spots near the basketball hoops (distance depends on grade). The first player dribbles to a spot and takes one shot. Make it: take the spot as a point, dribble it back and put it in the team hoop. Miss: give the ball to the next player. Most spots wins. Nobody is out; a miss just ends your turn. Equipment — 24 students (6 lines of 4): Basketballs 6 · Hula Hoops - 30\" 6 · Pylons - saucer 6 · Floor Markers-circles / -squares / -stars 24 · Whistle 1 · existing gym baskets. 60 students (10 lines of 6, two halves of the gym): Basketballs 10 · Hula Hoops - 30\" 10 · Pylons - saucer 10 · Floor Markers 24 plus Pylons - saucer about 16 as extra spots (40 spots) · Whistle 1. 60 students: two games, one in each half of the gym, 5 lines each, 12 markers per half plus saucer pylons as extra spots. Grades 1–2: spots close to lowered hoops or buckets. Grades 3–4: as shown. Grades 5–6: farther spots. Safety: look before you walk under any basket. Shoot only from a spot. Carry the floor marker. Get your own rebound. Stop signal: whistle means ball on hip."
    ],
    "safety": "Several baskets are in use at once, so look before you walk under any basket. Shoot only from a spot. Long shots are two-hand set shots, never thrown hard. Carry the saucer; do not slide on it. Walk across the shooting areas on the way back to the cone. Use the right ball size (junior or size 5 for Grades 1–4, size 6 for Grades 5–6). Never walk under a basket while someone is shooting at it. Stop signal: whistle or \"Freeze.\" Ball on your hip, stand still, eyes on the teacher.",
    "bestBand": "3–4",
    "alsoBand": "5–6",
-   "bandWhy": "Choosing a smart spot and shooting with balanced form suit Grades 3–6; Grades 1–2 use lowered hoops or buckets with close spots."
+   "bandWhy": "Choosing a smart spot and shooting with balanced form suit Grades 3–6; Grades 1–2 use lowered hoops or buckets with close spots.",
+   "aka": [
+    "Basketball Blitz"
+   ],
+   "aliases": [
+    "basketball-blitz"
+   ]
   },
   {
    "id": "tap-seven",
@@ -11148,6 +11168,465 @@ window.NEW_GAMES = {
    "g12": "Simple addition and subtraction to 5 (e.g., “1 + 2”, “5 - 1”); pair locomotor cues like walking briskly, skipping, galloping, or hopping.",
    "g34": "Larger subtraction, basic multiplication/division with answers 1–5 (e.g., “12 ÷ 3”, “15 ÷ 5”, “11 - 7”); vary the starting position (seated, push-up position, facing backward then turning on “Go”).",
    "g56": "Two-step mental math with answers 1–5 (e.g., “(3 × 4) - 8”, “25 ÷ 5”, “(18 ÷ 3) - 4”) or wipe and change the 5 whiteboards to numbers 6–10 for Round 2."
+  },
+  {
+   "added": "2027-02-01",
+   "addedOn": "2026-12-20",
+   "section": "Invasion / soccer–basketball–football",
+   "flag": "stay-in",
+   "stayIn": true,
+   "source": "Kid Fitness Challenge",
+   "notes": [],
+   "sources": [],
+   "unit": "January",
+   "suggestedMonth": "January",
+   "alsoFits": [],
+   "grades": "1–6",
+   "gradesFrom": "doc",
+   "cues": [],
+   "ifThis": [],
+   "id": "sideline-basketball",
+   "name": "Sideline Basketball",
+   "desc": "Two teams line up on opposite sidelines, each player with a number. The teacher calls 1, 2 or 3 numbers; those players run to their team’s centre hoop, take a basketball, shoot, put the ball back and jog back to the line. Every made basket scores 1 for the team. Nobody is out.",
+   "sports": "basketball shooting, reaction",
+   "links": [
+    "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=304s"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=304s",
+     "title": "6 Fun Elementary Phys Ed BASKETBALL GAMES! (Sideline Basketball starts at 5:04)",
+     "channel": "Kid Fitness Challenge"
+    }
+   ],
+   "videoNote": "Source demo (Sideline Basketball is about 5:04–6:18). Use the house rules below: nobody sits out.",
+   "type": "target",
+   "typeLabel": "Target & send",
+   "slot": "16–25",
+   "grouping": "2 teams · whole class",
+   "equipment": "24 students: Basketballs (size 5 for Grades 1–4) 6 · Hula Hoops - 30\" 2 · Pylons - saucer 2 · White Bds with markers 1 (score) · Whistle 1 · existing gym baskets 2. 60 students: Basketballs 12 · Hula Hoops - 30\" 4 · Pylons - saucer 4 · White Bds with markers 2 · Whistle 1 · existing gym baskets 4 (or 2 baskets plus Buckets-white/orange targets).",
+   "setup": "Two teams line up on opposite sidelines, each behind a pylon. Each player gets a number (1 to about 12). Put 2 hula hoops in the centre, each with 3 basketballs.",
+   "how": [
+    "Two teams line up on opposite sidelines, each behind a pylon. Each player gets a number (1 to about 12).",
+    "Put 2 hula hoops in the centre, each with 3 basketballs.",
+    "The teacher calls 1, 2 or 3 numbers. The players with those numbers from both teams run to their team’s centre hoop, take a ball and shoot.",
+    "After the shot, put the ball back in the centre hoop and jog back to your line.",
+    "A made basket scores 1 for the team. Keep score on the whiteboard."
+   ],
+   "variations": [
+    "Video variations: take 2 shots; put out spots for 1-, 2- and 3-point shots; shoot at your hoop, then at the opponent’s; underhand shots only; bonus point for getting the ball back to the hoop first; for older students, one team defends and one attacks.",
+    "Grades 1–2: walk or jog, shoot from close range or into a bucket, one number per call.",
+    "Grades 3–4: as shown.",
+    "Grades 5–6: add the defend/attack or 2-shot variations."
+   ],
+   "tips": [
+    "Share numbers so every player is on a team with a partner number in big lines (e.g., two players share \"4\" and both go). Waiting players practise ball-handling footwork in place or cheer.",
+    "60 students: Two courts side by side, about 30 each (15 v 15), each with its own 2 centre hoops, 6 balls and 2 baskets. Call numbers for both courts at once.",
+    "Stay-in: Nobody is out. Every number comes up again, and missed shots still count as a turn.",
+    "Year plan: January (basketball)."
+   ],
+   "roundEnds": "Play for a set time or until a team reaches an agreed score. Keep score by team only, never by player.",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "runs only when their number is called, shoots with control, puts the ball back in the centre hoop and jogs back to the line."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students modify movement to improve control and efficiency. [PDE2-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students investigate and demonstrate how elements of movement support physical activity. [PDE3-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students integrate and experiment with elements of movement to support physical activity. [PDE4-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 5 outcome",
+     "look": "Students demonstrate and adapt various movement patterns to enhance skill development. [PDE5-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 6 outcome",
+     "look": "Students adapt and apply movement patterns in controlled and dynamic physical activities. [PDE6-OI2-GQ2-LO1]"
+    }
+   ],
+   "g12": "Walk or jog, shoot from close range or into a bucket, one number per call.",
+   "g34": "As shown.",
+   "g56": "Add the defend/attack or 2-shot variations.",
+   "safety": "Only the called players leave the line. Look before you run to the centre hoop and before you go under a basket. Get your own rebound; no grabbing a ball from someone’s hands. Put the ball back in the hoop, don’t throw it in. Stop signal: whistle means ball on hip, stand still, eyes on the teacher.",
+   "bestBand": "3–4",
+   "alsoBand": "5–6",
+   "bandWhy": "Reacting to a called number and shooting under a little pressure suit Grades 2–6; Grades 1–2 walk or jog and shoot from close range or into a bucket.",
+   "order": 111
+  },
+  {
+   "added": "2027-02-01",
+   "addedOn": "2026-12-20",
+   "section": "Invasion / soccer–basketball–football",
+   "flag": "stay-in",
+   "stayIn": true,
+   "source": "Kid Fitness Challenge",
+   "notes": [],
+   "sources": [],
+   "unit": "January",
+   "suggestedMonth": "January",
+   "alsoFits": [],
+   "grades": "1–6",
+   "gradesFrom": "doc",
+   "cues": [],
+   "ifThis": [],
+   "sports": "basketball dribbling (and shooting), team relay",
+   "equipment": "24 students (6 lines of 4): Basketballs 6 · Hula Hoops - 30\" 6 · Pylons - saucer 6 · Bean Bags 36–48 · Whistle 1. Shooting Edition: existing gym baskets. 60 students (12 lines of 5): Basketballs 12 · Hula Hoops - 30\" 12 · Pylons - saucer 12 · Bean Bags 72 (75 inside) · Whistle 1.",
+   "type": "invasion",
+   "typeLabel": "Invasion & team",
+   "slot": "16–25",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "dribbles under control to collect one beanbag at a time, carries it safely to a hoop, and takes turns with teammates."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students demonstrate teamwork and support participation in a variety of physical activities. [PDE2-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students identify and demonstrate how teamwork supports positive interactions during physical activity. [PDE3-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students connect and demonstrate how teamwork enhances participation in physical activity. [PDE4-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 5 outcome",
+     "look": "Students demonstrate how collaboration influences physical activity. [PDE5-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 6 outcome",
+     "look": "Students adapt and apply movement patterns in controlled and dynamic physical activities. [PDE6-OI2-GQ2-LO1]"
+    }
+   ],
+   "g12": "Bounce-and-catch dribble or walk-dribble, shorter distance, Round 1 only.",
+   "g34": "As shown.",
+   "g56": "Shooting Edition and stealing rounds, weak-hand dribble.",
+   "safety": "Heads up while dribbling through the centre; slow down near the beanbag pile. One player per team in the centre at a time. No pushing or grabbing at hoops. Keep hoops 2 m from walls. Stop signal: whistle means ball on hip.",
+   "bestBand": "3–4",
+   "alsoBand": "1–2",
+   "bandWhy": "Dribbling to collect and steal beanbags one at a time suits Grades 2–5; Grades 1–2 use a bounce-and-catch or walk-dribble and play Round 1 only.",
+   "id": "steal-the-beanbag",
+   "name": "Steal the Beanbag",
+   "desc": "Teams line up behind pylons, each with a team hoop at the end. In Round 1, players dribble to the centre one at a time, bring back one beanbag and put it in the team hoop until the centre is empty. In Round 2, teams steal one beanbag at a time from other teams’ hoops. Most beanbags wins. Nobody is out.",
+   "links": [
+    "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=185s"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=185s",
+     "title": "6 Fun Elementary Phys Ed BASKETBALL GAMES! (Steal the Beanbag starts at 3:05)",
+     "channel": "Kid Fitness Challenge"
+    }
+   ],
+   "videoNote": "Source demo (Steal the Beanbag is about 3:05–4:20). Use the house rules below: nobody sits out.",
+   "grouping": "6 lines of 4 (24 students) · 12 lines of 5 (60 students)",
+   "setup": "Make lines (6, depending on class size), each behind a pylon with a hula hoop at the end of the line (team hoop). Spread the beanbags in the centre of the gym.",
+   "how": [
+    "Make lines (6, depending on class size), each behind a pylon with a hula hoop at the end of the line (team hoop).",
+    "Spread the beanbags in the centre of the gym.",
+    "Round 1: the first player in each line dribbles to the middle and takes one beanbag, dribbles back and puts it in the team hoop. Repeat until the centre is empty. Most beanbags wins.",
+    "Round 2: teams steal one beanbag at a time from another team’s hoop. The video plays this sideline vs sideline and adds up each sideline at the end of the time, or \"every team for themselves\".",
+    "Shooting Edition: see Steal the Beanbag: Shooting Edition.",
+    "Elite variation (older students): each team starts with 4 beanbags, steals from any hoop, first to 7 wins."
+   ],
+   "variations": [
+    "Shooting Edition (about 4:20–5:04 in the video): the first player shoots at the basket first. Make it: take 2 beanbags. Miss: take 1. See the Steal the Beanbag: Shooting Edition card.",
+    "Elite variation (older students): each team starts with 4 beanbags, steals from any hoop, first to 7 wins.",
+    "Grades 1–2: bounce-and-catch dribble or walk-dribble, shorter distance, Round 1 only.",
+    "Grades 3–4: as shown.",
+    "Grades 5–6: Shooting Edition and stealing rounds, weak-hand dribble."
+   ],
+   "tips": [
+    "Shooting Edition: the first player shoots at the basket first. Make it: take 2 beanbags. Miss: take 1. Count when the centre is empty; next round teams steal from each other.",
+    "One beanbag per trip (two in the Shooting Edition). Take beanbags only from a hoop, never from a player’s hands. Players carry the beanbag in one hand and dribble with the other, or tuck it in a pinnie; no throwing beanbags.",
+    "60 students: 12 lines around the gym, centre pile in the middle. For Round 2, play \"every team for themselves\" or split into two halves of the gym.",
+    "Stay-in: Nobody is out. Every player keeps taking turns.",
+    "Similar game on the site: Rob the Nest (Big-Group Games) has the same Round 1 idea of bringing items one at a time from the centre to a team base.",
+    "Year plan: January (basketball)."
+   ],
+   "roundEnds": "Round 1 ends when the centre is empty; Round 2 ends at the end of the time. Teams count beanbags; count by team only, never by player.",
+   "order": 112
+  },
+  {
+   "added": "2027-02-01",
+   "addedOn": "2026-12-20",
+   "section": "Invasion / soccer–basketball–football",
+   "flag": "stay-in",
+   "stayIn": true,
+   "source": "Kid Fitness Challenge",
+   "notes": [],
+   "sources": [],
+   "unit": "January",
+   "suggestedMonth": "January",
+   "alsoFits": [],
+   "grades": "1–6",
+   "gradesFrom": "doc",
+   "cues": [],
+   "ifThis": [],
+   "sports": "basketball dribbling (and shooting), team relay",
+   "equipment": "24 students (6 lines of 4): Basketballs 6 · Hula Hoops - 30\" 6 · Pylons - saucer 6 · Bean Bags 36–48 · Whistle 1. Shooting Edition: existing gym baskets. 60 students (12 lines of 5): Basketballs 12 · Hula Hoops - 30\" 12 · Pylons - saucer 12 · Bean Bags 72 (75 inside) · Whistle 1.",
+   "type": "invasion",
+   "typeLabel": "Invasion & team",
+   "slot": "16–25",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "dribbles under control to collect one beanbag at a time, carries it safely to a hoop, and takes turns with teammates."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students demonstrate teamwork and support participation in a variety of physical activities. [PDE2-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students identify and demonstrate how teamwork supports positive interactions during physical activity. [PDE3-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students connect and demonstrate how teamwork enhances participation in physical activity. [PDE4-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 5 outcome",
+     "look": "Students demonstrate how collaboration influences physical activity. [PDE5-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 6 outcome",
+     "look": "Students adapt and apply movement patterns in controlled and dynamic physical activities. [PDE6-OI2-GQ2-LO1]"
+    }
+   ],
+   "g12": "Bounce-and-catch dribble or walk-dribble, shorter distance, Round 1 only.",
+   "g34": "As shown.",
+   "g56": "Shooting Edition and stealing rounds, weak-hand dribble.",
+   "safety": "Heads up while dribbling through the centre; slow down near the beanbag pile. One player per team in the centre at a time. No pushing or grabbing at hoops. Keep hoops 2 m from walls. Stop signal: whistle means ball on hip.",
+   "bestBand": "3–4",
+   "alsoBand": "1–2",
+   "bandWhy": "Dribbling to collect and steal beanbags one at a time suits Grades 2–5; Grades 1–2 use a bounce-and-catch or walk-dribble and play Round 1 only.",
+   "id": "steal-the-beanbag-shooting-edition",
+   "name": "Steal the Beanbag: Shooting Edition",
+   "desc": "The shooting version of Steal the Beanbag: the first player in each line shoots at the basket first. Make it: take 2 beanbags from the centre. Miss: take 1. Players dribble the beanbags back to the team hoop. Count when the centre is empty; in the next round teams steal from each other. Nobody is out.",
+   "links": [
+    "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=260s"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=260s",
+     "title": "6 Fun Elementary Phys Ed BASKETBALL GAMES! (Steal the Beanbag: Shooting Edition starts at 4:20)",
+     "channel": "Kid Fitness Challenge"
+    }
+   ],
+   "videoNote": "Source demo (Steal the Beanbag: Shooting Edition is about 4:20–5:04). Use the house rules below: nobody sits out.",
+   "grouping": "6 lines of 4 (24 students) · 12 lines of 5 (60 students)",
+   "setup": "Make lines (6, depending on class size), each behind a pylon with a hula hoop at the end of the line (team hoop). Spread the beanbags in the centre of the gym. Use the existing gym baskets.",
+   "how": [
+    "Make lines (6, depending on class size), each behind a pylon with a hula hoop at the end of the line (team hoop).",
+    "Spread the beanbags in the centre of the gym.",
+    "Shooting Edition: the first player shoots at the basket first. Make it: take 2 beanbags. Miss: take 1.",
+    "Dribble back and put the beanbags in the team hoop.",
+    "Count when the centre is empty; next round teams steal from each other."
+   ],
+   "variations": [
+    "Original version: Steal the Beanbag (Round 1 from the centre, Round 2 stealing from other teams’ hoops).",
+    "Elite variation (older students): each team starts with 4 beanbags, steals from any hoop, first to 7 wins.",
+    "Grades 1–2: bounce-and-catch dribble or walk-dribble, shorter distance, Round 1 only.",
+    "Grades 3–4: as shown.",
+    "Grades 5–6: Shooting Edition and stealing rounds, weak-hand dribble."
+   ],
+   "tips": [
+    "Round 1: the first player in each line dribbles to the middle and takes one beanbag, dribbles back and puts it in the team hoop. Repeat until the centre is empty. Most beanbags wins.",
+    "Round 2: teams steal one beanbag at a time from another team’s hoop. The video plays this sideline vs sideline and adds up each sideline at the end of the time, or \"every team for themselves\".",
+    "One beanbag per trip (two in the Shooting Edition). Take beanbags only from a hoop, never from a player’s hands. Players carry the beanbag in one hand and dribble with the other, or tuck it in a pinnie; no throwing beanbags.",
+    "60 students: 12 lines around the gym, centre pile in the middle. For Round 2, play \"every team for themselves\" or split into two halves of the gym.",
+    "Stay-in: Nobody is out. Every player keeps taking turns.",
+    "Similar game on the site: Rob the Nest (Big-Group Games) has the same Round 1 idea of bringing items one at a time from the centre to a team base.",
+    "Year plan: January (basketball)."
+   ],
+   "roundEnds": "The round ends when the centre is empty, then teams count beanbags. The stealing round ends at the end of the time. Count by team only, never by player.",
+   "order": 113
+  },
+  {
+   "added": "2027-02-01",
+   "addedOn": "2026-12-20",
+   "section": "Invasion / soccer–basketball–football",
+   "flag": "stay-in",
+   "stayIn": true,
+   "source": "Kid Fitness Challenge",
+   "notes": [],
+   "sources": [],
+   "unit": "January",
+   "suggestedMonth": "January",
+   "alsoFits": [],
+   "grades": "1–6",
+   "gradesFrom": "doc",
+   "cues": [],
+   "ifThis": [],
+   "id": "codebreaker-basketball",
+   "name": "Codebreaker Basketball",
+   "desc": "The teacher writes a code using the floor markers, e.g., \"Star, Square, Circle\". Players take turns dribbling and bouncing the ball once on the correct spots in the code’s order. After cracking the code, the player gets 1 beanbag for the team and brings it to the team hoop. Nobody is out.",
+   "sports": "basketball dribbling, memory / problem solving",
+   "links": [
+    "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=5s"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=5s",
+     "title": "6 Fun Elementary Phys Ed BASKETBALL GAMES! (Codebreaker Basketball starts at 0:05)",
+     "channel": "Kid Fitness Challenge"
+    }
+   ],
+   "videoNote": "Source demo (Codebreaker Basketball is about 0:05–1:11). The video’s code uses a \"foot\" marker; our version uses squares because there are no foot markers in the inventory. Use the house rules below: nobody sits out.",
+   "type": "invasion",
+   "typeLabel": "Invasion & team",
+   "slot": "16–25",
+   "grouping": "6 lines of 4 (24 students) · 12 lines of 5 (60 students)",
+   "equipment": "24 students (6 lines of 4): Basketballs 6 · Hula Hoops - 30\" 6 · Pylons - saucer 6 · Bean Bags about 40 · Floor Markers-stars 12, -circles 6, -squares 6 (24) · White Bds with markers 1 (code) · Whistle 1. 60 students (12 lines of 5): Basketballs 12 · Hula Hoops - 30\" 12 · Pylons - saucer 12 · Bean Bags 72 · Floor Markers 24 plus Pylons - saucer or coil rings as extra \"spots\" if needed, split into two halves · White Bds with markers 2 · Whistle 1.",
+   "setup": "Make 6 lines, each behind a pylon with a hula hoop at the end. Spread the beanbags on the other side of the gym and the spots in the middle. The teacher writes a code using the spots, e.g., \"Star, Square, Circle\" (video: \"Star, Foot, Circle\"; no foot markers in inventory, so use squares).",
+   "how": [
+    "Make 6 lines, each behind a pylon with a hula hoop at the end.",
+    "Spread the beanbags on the other side of the gym and the spots in the middle.",
+    "The teacher writes a code using the spots, e.g., \"Star, Square, Circle\" (video: \"Star, Foot, Circle\"; no foot markers in inventory, so use squares).",
+    "A player dribbles and bounces the ball once on the correct spots in the code’s order.",
+    "After cracking the code, the player gets 1 beanbag for the team and brings it to the team hoop.",
+    "Keep the same code or change it each round."
+   ],
+   "variations": [
+    "Keep the same code or change it each round.",
+    "60 students: 12 lines; two code zones (one per half) with their own beanbags, or one centre with alternating turns."
+   ],
+   "tips": [
+    "If a player gets the order wrong, they go back to the line and the next player tries; no penalty laps.",
+    "60 students: 12 lines; two code zones (one per half) with their own beanbags, or one centre with alternating turns.",
+    "Stay-in: Nobody is out.",
+    "Year plan: January (basketball)."
+   ],
+   "roundEnds": "Play for a set time or until the beanbags are gone. Teams count beanbags; count by team only, never by player.",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "remembers the code, dribbles under control and bounces the ball on the spots in the right order."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students modify movement to improve control and efficiency. [PDE2-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students investigate and demonstrate how elements of movement support physical activity. [PDE3-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students integrate and experiment with elements of movement to support physical activity. [PDE4-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 5 outcome",
+     "look": "Students demonstrate and adapt various movement patterns to enhance skill development. [PDE5-OI2-GQ2-LO1]"
+    }
+   ],
+   "g12": "A 2-part code, bounce-and-catch dribble, spots close together (our suggestion).",
+   "g34": "As shown.",
+   "g56": "A longer code, weak-hand dribble (our suggestion).",
+   "safety": "Heads up in the centre; bounce the ball on the spot, don’t step on markers. One beanbag per trip. Stop signal: whistle means ball on hip.",
+   "bestBand": "3–4",
+   "alsoBand": "1–2",
+   "bandWhy": "Remembering a short code and dribbling to the spots in order suit Grades 2–5; Grades 1–2 can use a 2-part code.",
+   "order": 114
+  },
+  {
+   "added": "2027-02-01",
+   "addedOn": "2026-12-20",
+   "section": "Invasion / soccer–basketball–football",
+   "flag": "stay-in",
+   "stayIn": true,
+   "source": "Kid Fitness Challenge",
+   "notes": [],
+   "sources": [],
+   "unit": "January",
+   "suggestedMonth": "January",
+   "alsoFits": [],
+   "grades": "1–6",
+   "gradesFrom": "doc",
+   "cues": [],
+   "ifThis": [],
+   "id": "thin-ice-basketball",
+   "name": "Thin Ice Basketball",
+   "aka": [
+    "Variation of Pin-course dribble"
+   ],
+   "desc": "Variation of Pin-course dribble (PE Games Library). Each team sets its pins in shapes or lines in its own section of the gym. Players take turns dribbling around, inside, or in and out of the pins to earn points. Knock down a pin: no point; stand it back up for the next player. Nobody is out.",
+   "sports": "basketball dribbling control",
+   "links": [
+    "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=71s"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=iNuoSO_4r5I&t=71s",
+     "title": "6 Fun Elementary Phys Ed BASKETBALL GAMES! (Thin Ice Basketball starts at 1:11)",
+     "channel": "Kid Fitness Challenge"
+    }
+   ],
+   "videoNote": "Source demo (Thin Ice Basketball is about 1:11–2:10). Use the house rules below: nobody sits out.",
+   "type": "target",
+   "typeLabel": "Target & send",
+   "slot": "6–15",
+   "grouping": "6 teams of 4 (24 students) · 10 teams of 6 (60 students)",
+   "equipment": "24 students (6 teams of 4): Basketballs 6 · Wooden Pins 18 plus plastic pins from Bowling Pin Sets, or Pylons -12\" (33) as pins, 4–6 per team · Whistle 1. 60 students (10 teams of 6): Basketballs 10 · pins/Pylons -12\" 4–6 per team (40–60; use Pylons - saucer to top up if needed) · Whistle 1.",
+   "setup": "Each team takes its pins and basketball to its own section of the gym. The teacher asks teams to set their pins in shapes or lines.",
+   "how": [
+    "Each team takes its pins and basketball to its own section of the gym.",
+    "The teacher asks teams to set their pins in shapes or lines.",
+    "Players take turns dribbling around, inside, or in and out of the pins to earn points.",
+    "Knock down a pin: no point; stand it back up for the next player."
+   ],
+   "variations": [
+    "Video variations: timed rounds; dribble with the opposite hand; teams build a course for other teams.",
+    "60 students: 10 team areas around the gym, at least 2 m apart."
+   ],
+   "tips": [
+    "Pin-course dribble (PE Games Library): partners build a pin line and dribble without knocking the pins. Thin Ice Basketball is the team version.",
+    "Related on the site: Avoid the Mines (dribble through cones avoiding mines).",
+    "Stay-in: Nobody is out; a knocked pin only means no point this turn.",
+    "Year plan: January (basketball)."
+   ],
+   "roundEnds": "Play timed rounds or a set number of turns per player. Count points by team only, never by player.",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "dribbles under control around, inside, or in and out of the pins without knocking them down, and resets a knocked pin for the next player."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 1 outcome",
+     "look": "Students demonstrate how movement can support different types of physical activity. [PDE1-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students modify movement to improve control and efficiency. [PDE2-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students investigate and demonstrate how elements of movement support physical activity. [PDE3-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students integrate and experiment with elements of movement to support physical activity. [PDE4-OI2-GQ2-LO1]"
+    }
+   ],
+   "g12": "Pins set farther apart, bounce-and-catch dribble, dribble around the pins (our suggestion).",
+   "g34": "As shown.",
+   "g56": "Dribble with the opposite hand, or teams build a course for other teams (our suggestion).",
+   "safety": "Dribble under control, eyes up between bounces. Walk to reset pins. Keep areas 2 m from walls. Stop signal: whistle means ball on hip.",
+   "bestBand": "1–2",
+   "alsoBand": "3–4",
+   "bandWhy": "Dribbling around pins under control suits Grades 1–4; older students can dribble with the opposite hand or build courses for other teams.",
+   "order": 115
   }
  ]
 };
