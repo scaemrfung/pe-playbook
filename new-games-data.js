@@ -5,8 +5,8 @@
    Weekly routine: download the docx, run update.py, commit this file + new-games.html. */
 window.NEW_GAMES = {
  "title": "New Games This Week",
- "lastUpdated": "2026-12-20T21:56:23Z",
- "lastUpdatedLabel": "Sun, Dec 20, 2026, 3:56 PM MT",
+ "lastUpdated": "2026-12-20T23:17:45Z",
+ "lastUpdatedLabel": "Sun, Dec 20, 2026, 5:17 PM MT",
  "sourceDoc": {
   "title": "PE Games Library",
   "file": "PE Games Library.docx",
@@ -77,7 +77,7 @@ window.NEW_GAMES = {
   {
    "key": "2027-02-01",
    "label": "Week of Feb 1, 2027",
-   "count": 5,
+   "count": 6,
    "addedOn": "2026-12-20",
    "addedOnLabel": "Sun Dec 20, 2026"
   },
@@ -11627,6 +11627,106 @@ window.NEW_GAMES = {
    "alsoBand": "3–4",
    "bandWhy": "Dribbling around pins under control suits Grades 1–4; older students can dribble with the opposite hand or build courses for other teams.",
    "order": 115
+  },
+  {
+   "added": "2027-02-01",
+   "addedOn": "2026-12-20",
+   "section": "Invasion / soccer–basketball–football",
+   "flag": "stay-in",
+   "stayIn": true,
+   "source": "PE School (idea by Drew Burris, @project_physed)",
+   "notes": [],
+   "sources": [],
+   "unit": "January",
+   "suggestedMonth": "January",
+   "alsoFits": [],
+   "grades": "1–6",
+   "gradesFrom": "inferred",
+   "cues": [],
+   "ifThis": [],
+   "id": "bounce-pass-buddies",
+   "name": "Bounce Pass Buddies",
+   "desc": "Partners stand on opposite sides of a floor hoop and make 3 bounce passes, bouncing the ball inside the hoop. After the 3 passes, the player without the ball moves to another hoop to find a new bounce pass buddy, and the player holding the ball stays at the hoop and holds it over their head so players looking for a partner can spot them. Everyone keeps playing; nobody is out.",
+   "sports": "basketball bounce passing, partner changes",
+   "links": [
+    "https://www.youtube.com/watch?v=B2sBnaHIw98"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=B2sBnaHIw98",
+     "title": "P.E. Basketball Drill: \"Bounce Pass Buddies\"",
+     "channel": "PE School"
+    }
+   ],
+   "videoNote": "Source demo (rules about 0:28–1:20). Use the house rules below: nobody sits out.",
+   "type": "coop",
+   "typeLabel": "Cooperative & circus",
+   "slot": "16–25",
+   "grouping": "Whole class in pairs, one pair per floor hoop · 3–5 minute rounds · freeze on the whistle",
+   "equipment": "24 students (12 pairs): Basketballs (size 5 for Grades 1–4) 12 · Hula Hoops - 30\" 12 · Whistle 1. 60 students (30 pairs): Basketballs 30 · Hula Hoops - 30\" 30 · Whistle 1.",
+   "setup": "Spread the hula hoops on the gym floor, about 2–3 m apart. Pair the students; one student in each pair has a basketball. Each pair goes to a hoop and stands on opposite sides of it.",
+   "how": [
+    "Spread the hula hoops on the gym floor. Pair the students; one student in each pair has a basketball.",
+    "Each pair goes to a hoop and stands on opposite sides of it.",
+    "Partners make 3 bounce passes, using the hoop on the floor as the target for the bounce.",
+    "After 3 bounce passes, the student who does not have the ball moves to another hoop to find a new bounce pass buddy. They can pair up with a student who has a ball and is waiting.",
+    "The student who has the basketball after the 3 bounce passes stays at the hoop and lifts the ball over their head, so students looking for a new partner can easily see them.",
+    "The new pair makes 3 bounce passes, and the rotation repeats."
+   ],
+   "variations": [
+    "Grades 1–2: stand closer to the hoop, chest pass or one bounce from close range, and 2 passes before switching (our suggestion).",
+    "Grades 3–4: as shown.",
+    "Grades 5–6: count only bounce passes that land inside the hoop, pass with the non-dominant hand, or add a chest pass as the third pass (our suggestion).",
+    "Odd number of students: the student without a partner waits at an empty hoop with a ball held over their head until a partner comes (our suggestion).",
+    "60 students: 30 hoops spread over the whole gym, with walking paths between hoops."
+   ],
+   "tips": [
+    "Practise the bounce pass with one pair first: step to the target, push the ball down so it bounces about halfway to the partner.",
+    "Remind students to walk or jog to the next hoop and look before they cross the gym.",
+    "Odd number of students: the student without a partner waits at an empty hoop with a ball held over their head until a partner comes (our suggestion).",
+    "Stay-in: Nobody is out. Every student keeps finding new partners.",
+    "Related on the site: Perfect Pass / The Perfect Pass (catch inside a hoop) and the Bounce-pass through hoops station.",
+    "Year plan: January (basketball)."
+   ],
+   "roundEnds": "Play 3–5 minute rounds, then freeze on the whistle and switch to a new skill focus. No score.",
+   "outcomes": [
+    {
+     "code": "Look-fors",
+     "look": "makes bounce passes that bounce inside the hoop, catches with soft hands, and finds a new partner calmly after 3 passes."
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 1 outcome",
+     "look": "Students demonstrate how movement can support different types of physical activity. [PDE1-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 2 outcome",
+     "look": "Students modify movement to improve control and efficiency. [PDE2-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students investigate and demonstrate how elements of movement support physical activity. [PDE3-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 3 outcome",
+     "look": "Students identify and demonstrate how teamwork supports positive interactions during physical activity. [PDE3-OI2-GQ3-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 4 outcome",
+     "look": "Students integrate and experiment with elements of movement to support physical activity. [PDE4-OI2-GQ2-LO1]"
+    },
+    {
+     "code": "Physical Education and Wellness · Grade 5 outcome",
+     "look": "Students demonstrate and adapt various movement patterns to enhance skill development. [PDE5-OI2-GQ2-LO1]"
+    }
+   ],
+   "g12": "Stand closer to the hoop, chest pass or one bounce from close range, and 2 passes before switching (our suggestion).",
+   "g34": "As shown.",
+   "g56": "Count only bounce passes that land inside the hoop, pass with the non-dominant hand, or add a chest pass as the third pass (our suggestion).",
+   "safety": "Walk or jog between hoops and look before crossing the gym. Hoops stay flat on the floor; no lifting or throwing hoops. Bounce passes stay low. Chase a loose ball only when the path is clear. Stop signal: whistle means ball on hip, stand still, eyes on the teacher.",
+   "bestBand": "3–4",
+   "alsoBand": "1–2",
+   "bandWhy": "Making controlled bounce passes into a floor target and changing partners suit Grades 2–5; Grades 1–2 can stand closer and use a chest pass or one bounce.",
+   "order": 116
   }
  ]
 };

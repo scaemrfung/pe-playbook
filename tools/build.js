@@ -442,6 +442,7 @@ function renderMonth(m) {
       ["codebreaker-basketball", "Codebreaker Basketball", "Dribble and bounce on the floor markers in the code’s order to earn a beanbag."],
       ["basketball-blitz", "Basketball Blitz", "Line-relay variation of Hot Shot Basketball: one shot per turn, and a made shot wins that spot for your team."],
       ["thin-ice-basketball", "Thin Ice Basketball", "Variation of Pin-course dribble: dribble around the pins without knocking them down."],
+      ["bounce-pass-buddies", "Bounce Pass Buddies", "Partners make 3 bounce passes into a floor hoop, then the player without the ball finds a new buddy."],
     ],
   };
   const suggested = SUGGESTED_GAMES[m.name] || [];

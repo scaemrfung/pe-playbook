@@ -341,6 +341,7 @@ window.GAME_INDEX = [
 ["Steal the Beanbag: Shooting Edition","n","steal-the-beanbag-shooting-edition",""],
 ["Codebreaker Basketball","n","codebreaker-basketball",""],
 ["Thin Ice Basketball","n","thin-ice-basketball","Variation of Pin-course dribble"],
+["Bounce Pass Buddies","n","bounce-pass-buddies",""],
 ["Aces","w","warmup-1",""],
 ["Alphabet Soup","w","warmup-2",""],
 ["Backboard Dodge Ball","w","warmup-2a",""],
