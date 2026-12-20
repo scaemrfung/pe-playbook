@@ -1055,25 +1055,25 @@ window.GAMES_OF_THE_WEEK = {
      "blurb": "Simpler rules, lots of moving, and one skill at a time.",
      "picks": [
       {
-       "name": "Waspital",
-       "reason": "Everybody-is-it tag with a stretch hospital to start the term.",
-       "href": "games.html#waspital",
-       "page": "Big-Group Games",
-       "equipment": "1–2 hoops."
-      },
-      {
-       "name": "Dice Wave Dribble",
-       "reason": "A roll of the die sends groups dribbling across the gym.",
-       "href": "new-games.html#dice-wave-dribble",
+       "name": "Steal the Beanbag",
+       "reason": "Dribble to the centre and bring one beanbag home to your team hoop.",
+       "href": "new-games.html#steal-the-beanbag",
        "page": "New Games",
-       "equipment": "1 Exercise Dice set of 2 (he does not have a \"large foam die\" by that name; he has 2 sets, so 4 large exercise dice); one ball per student (Soccer…"
+       "equipment": "24 students (6 lines of 4): Basketballs 6 · Hula Hoops - 30\" 6 · Pylons - saucer 6 · Bean Bags 36–48 · Whistle 1. Shooting Edition: existing gym…"
       },
       {
-       "name": "Collect the Treasure",
-       "reason": "Carry treasure home one piece at a time as a team.",
-       "href": "games.html#collect-the-treasure",
-       "page": "Big-Group Games",
-       "equipment": "Beanbags, 4 hoops."
+       "name": "Thin Ice Basketball",
+       "reason": "Dribble around, inside, or in and out of the pins without knocking one down.",
+       "href": "new-games.html#thin-ice-basketball",
+       "page": "New Games",
+       "equipment": "24 students (6 teams of 4): Basketballs 6 · Wooden Pins 18 plus plastic pins from Bowling Pin Sets, or Pylons -12\" (33) as pins, 4–6 per team…"
+      },
+      {
+       "name": "Codebreaker Basketball",
+       "reason": "Remember the code, then dribble and bounce on the right spots in order.",
+       "href": "new-games.html#codebreaker-basketball",
+       "page": "New Games",
+       "equipment": "24 students (6 lines of 4): Basketballs 6 · Hula Hoops - 30\" 6 · Pylons - saucer 6 · Bean Bags about 40 · Floor Markers-stars 12, -circles 6…"
       }
      ]
     },
@@ -1083,25 +1083,25 @@ window.GAMES_OF_THE_WEEK = {
      "blurb": "More strategy, teamwork and game skills.",
      "picks": [
       {
-       "name": "Team Tag",
-       "reason": "Pass the ball to get close enough to tag.",
-       "href": "games.html#team-tag",
-       "page": "Big-Group Games",
-       "equipment": "1 playground ball or pinnie, bag of extra pinnies."
-      },
-      {
-       "name": "Wall chest-pass relay",
-       "reason": "Chest passes off the wall in a quick relay.",
-       "href": "games.html#wall-chest-pass-relay",
-       "page": "Big-Group Games",
-       "equipment": "Hoop, soccer or basketball, wall space."
-      },
-      {
-       "name": "Noodle Tag Basketball",
-       "reason": "Score while noodle taggers send you back.",
-       "href": "new-games.html#noodle-tag-basketball",
+       "name": "Sideline Basketball",
+       "reason": "Listen for your number, then race to shoot for your team.",
+       "href": "new-games.html#sideline-basketball",
        "page": "New Games",
-       "equipment": "Basketballs; noodles for defenders; hoops"
+       "equipment": "24 students: Basketballs (size 5 for Grades 1–4) 6 · Hula Hoops - 30\" 2 · Pylons - saucer 2 · White Bds with markers 1 (score) · Whistle 1…"
+      },
+      {
+       "name": "Hot Shot Basketball",
+       "reason": "Pick a smart shooting spot, make the basket, and collect the saucer for your team.",
+       "href": "new-games.html#hot-shot-basketball",
+       "page": "New Games",
+       "equipment": "1 basketball per player (or 1 per pair); every basket in the gym; 4 team cones (Pylons -12\" or Pylons - 18\"); 30–40 Pylons - saucer as shooting…"
+      },
+      {
+       "name": "Steal the Beanbag: Shooting Edition",
+       "reason": "Make the shot to earn two beanbags, then dribble them home.",
+       "href": "new-games.html#steal-the-beanbag-shooting-edition",
+       "page": "New Games",
+       "equipment": "24 students (6 lines of 4): Basketballs 6 · Hula Hoops - 30\" 6 · Pylons - saucer 6 · Bean Bags 36–48 · Whistle 1. Shooting Edition: existing gym…"
       }
      ]
     }
@@ -1131,11 +1131,11 @@ window.GAMES_OF_THE_WEEK = {
        "equipment": "Flag Football Tails -y-b-r (one per player)"
       },
       {
-       "name": "Dribble the gates",
-       "reason": "Dribble through cone gates with finger pads and head up.",
-       "href": "games.html#dribble-the-gates",
-       "page": "Big-Group Games",
-       "equipment": "4 cone gates, basketball."
+       "name": "Line Math",
+       "reason": "Solve the equation, then run to the matching number and back.",
+       "href": "new-games.html#line-math",
+       "page": "New Games",
+       "equipment": "White Bds with markers: 5 / 5 (write one large number, 1–5, on each whiteboard); Pylons -12\": 5 / 10 (1–2 pylons to prop up and mark each numbered…"
       },
       {
        "name": "Captain Ball",
@@ -1152,11 +1152,11 @@ window.GAMES_OF_THE_WEEK = {
      "blurb": "More strategy, teamwork and game skills.",
      "picks": [
       {
-       "name": "Booger Ball",
-       "reason": "A tagged ball carrier must pass, so passing beats dribbling.",
-       "href": "games.html#booger-ball",
-       "page": "Big-Group Games",
-       "equipment": "1 basketball or playground ball, pinnies, a net and/or hoop."
+       "name": "Tap Seven",
+       "reason": "Tap balls, shoot free throws, and be first to seven.",
+       "href": "new-games.html#tap-seven",
+       "page": "New Games",
+       "equipment": "2 basketballs per group of 3; one wall basket per group (use every basket, and lower any that use the Basketball hooks-cranks). He does not have…"
       },
       {
        "name": "Throw & Go",
@@ -1166,11 +1166,11 @@ window.GAMES_OF_THE_WEEK = {
        "equipment": "1 ball per pair or circle"
       },
       {
-       "name": "Cornerball",
-       "reason": "Pass to a teammate in a corner hoop to score: getting open.",
-       "href": "games.html#cornerball",
-       "page": "Big-Group Games",
-       "equipment": "4 hoops, playground ball, pinnies."
+       "name": "Around the World",
+       "reason": "Shoot from spot to spot around the key and decide when to risk it.",
+       "href": "new-games.html#around-the-world",
+       "page": "New Games",
+       "equipment": "1 basketball per group; one basket per group of 2–4; 5 Floor Markers (circles, squares, stars) per basket for younger grades (he does not have…"
       }
      ]
     }
@@ -1200,11 +1200,11 @@ window.GAMES_OF_THE_WEEK = {
        "equipment": "Four corner spots."
       },
       {
-       "name": "Bounce & Scoop",
-       "reason": "Catch a one-bounce feed: tracking the ball.",
-       "href": "games.html#bounce-scoop",
-       "page": "Big-Group Games",
-       "equipment": "Tennis balls and a cone"
+       "name": "Five in a Row",
+       "reason": "Land beanbags in a growing line of hoops, one hoop at a time.",
+       "href": "new-games.html#five-in-a-row",
+       "page": "New Games",
+       "equipment": "Hula Hoops - 30\" and Hula Hoops - 24\" (B-10, Y-10, R-5) : 30 / 50 in total (5 per team; 6 teams of 4 / 10 teams of 6); Bean Bags : 30 / 50 (5 per…"
       },
       {
        "name": "Rob the Nest",
@@ -1221,11 +1221,11 @@ window.GAMES_OF_THE_WEEK = {
      "blurb": "More strategy, teamwork and game skills.",
      "picks": [
       {
-       "name": "Heist the Treasure",
-       "reason": "Steal from the middle and decide when to go.",
-       "href": "games.html#heist-the-treasure",
-       "page": "Big-Group Games",
-       "equipment": "Beanbags, 4 hoops, optional 2 taggers."
+       "name": "3-2-1 Basketball",
+       "reason": "Three shots worth 3, 2 and 1: count as a team to 21.",
+       "href": "new-games.html#3-2-1-basketball",
+       "page": "New Games",
+       "equipment": "1 basketball per team; 2 or 4 baskets."
       },
       {
        "name": "Go for Goal",
@@ -1269,18 +1269,18 @@ window.GAMES_OF_THE_WEEK = {
        "equipment": "Two end lines."
       },
       {
-       "name": "Side to Side",
-       "reason": "Partner passing with side jumps between hoops.",
-       "href": "games.html#side-to-side",
-       "page": "Big-Group Games",
-       "equipment": "Line of hoops; 1 ball per pair"
+       "name": "Solar System",
+       "reason": "Pass and catch across the circle while the hoop spins.",
+       "href": "new-games.html#solar-system",
+       "page": "New Games",
+       "equipment": "Hula Hoops - 30\" : 4 / 10; Softex (yellow) : 4 / 10, plus 2 spares; Whistle : 1 (24 students / 60 students)."
       },
       {
-       "name": "Hoop Target Bowling",
-       "reason": "Land a throw in a hoop: aim like a basketball shot.",
-       "href": "games.html#hoop-target-bowling",
-       "page": "Big-Group Games",
-       "equipment": "Floor hoops, soft balls"
+       "name": "Bounce Pass Buddies",
+       "reason": "Bounce-pass with a partner into the hoop, then find a new buddy.",
+       "href": "new-games.html#bounce-pass-buddies",
+       "page": "New Games",
+       "equipment": "24 students (12 pairs): Basketballs (size 5 for Grades 1–4) 12 · Hula Hoops - 30\" 12 · Whistle 1. 60 students (30 pairs): Basketballs 30 · Hula…"
       }
      ]
     },
@@ -1297,11 +1297,11 @@ window.GAMES_OF_THE_WEEK = {
        "equipment": "Optional one soft ball or Pylons - saucer · optional clothespins"
       },
       {
-       "name": "Reaction Speed",
-       "reason": "Catch the dropped ball: quick hands for passing.",
-       "href": "games.html#reaction-speed",
-       "page": "Big-Group Games",
-       "equipment": "Trios: cone as a height marker, tennis ball"
+       "name": "Rock Paper Scissors Layup",
+       "reason": "Win Rock, Paper, Scissors, then drive for the layup.",
+       "href": "new-games.html#rock-paper-scissors-layup",
+       "page": "New Games",
+       "equipment": "1 basketball per group of 3; one wall basket per group (lower any that use the Basketball hooks-cranks). He does not have portable hoops; for…"
       },
       {
        "name": "Jump Shot Handball",
