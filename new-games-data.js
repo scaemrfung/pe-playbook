@@ -5,8 +5,8 @@
    Weekly routine: download the docx, run update.py, commit this file + new-games.html. */
 window.NEW_GAMES = {
  "title": "New Games This Week",
- "lastUpdated": "2026-12-20T23:17:45Z",
- "lastUpdatedLabel": "Sun, Dec 20, 2026, 5:17 PM MT",
+ "lastUpdated": "2026-12-23T01:11:58Z",
+ "lastUpdatedLabel": "Tue, Dec 22, 2026, 7:11 PM MT",
  "sourceDoc": {
   "title": "PE Games Library",
   "file": "PE Games Library.docx",
@@ -6448,6 +6448,7 @@ window.NEW_GAMES = {
    "notes": [],
    "links": [
     "https://www.youtube.com/watch?v=nYB1lLURXAk",
+    "https://www.youtube.com/shorts/mRz3l4hEuT8",
     "https://physedgames.com/hoop-rollers/"
    ],
    "order": 62,
@@ -6518,6 +6519,11 @@ window.NEW_GAMES = {
      "url": "https://www.youtube.com/watch?v=nYB1lLURXAk",
      "title": "AWESOME game for physical education",
      "channel": "PhysEdGames"
+    },
+    {
+     "url": "https://www.youtube.com/shorts/mRz3l4hEuT8",
+     "title": "Three-hoop roll & collect demo (teams of 3)",
+     "channel": "Coach Gelardi"
     }
    ],
    "sources": [
@@ -6537,7 +6543,8 @@ window.NEW_GAMES = {
    "variations": [
     "Grades 1–2: Hoops close, two-hand roll. Skip the stealing step.",
     "Grades 3–4: Play as in the video, including stealing.",
-    "Grades 5–6: Farther hoops, non-dominant hand, or a team plan for which team to steal from (our adaptation)."
+    "Grades 5–6: Farther hoops, non-dominant hand, or a team plan for which team to steal from (our adaptation).",
+    "Three-hoop, teams-of-3 version (Coach Gelardi video): Teams of 3 line up behind a saucer pylon with 3 hoops in a straight line; players roll a tennis ball (or Softex/foam dodgeball) low to stop inside a hoop and collect it. To keep everyone playing, a team that collects all 3 hoops resets and tries to beat their time (or moves into the stealing round in Grades 3–6). Scales to 60 students with 20 teams of 3 (two rows of 10 lanes rolling from opposite baselines, 3 m between rows, or waves of 10)."
    ],
    "safety": "Soft balls only, rolled on the floor (no throwing). One roller per team at a time. Retrieve only when the lane is clear and walk on the side of the lane. Stealing teams roll from behind their far cones only. Hoops and cones 2 m from walls. Stop signal: \"Freeze\" (hold your ball).",
    "bestBand": "3–4",
