@@ -5,8 +5,8 @@
    Weekly routine: download the docx, run update.py, commit this file + new-games.html. */
 window.NEW_GAMES = {
  "title": "New Games This Week",
- "lastUpdated": "2026-12-23T01:11:58Z",
- "lastUpdatedLabel": "Tue, Dec 22, 2026, 7:11 PM MT",
+ "lastUpdated": "2026-12-23T21:10:52Z",
+ "lastUpdatedLabel": "Wed, Dec 23, 2026, 3:10 PM MT",
  "sourceDoc": {
   "title": "PE Games Library",
   "file": "PE Games Library.docx",
@@ -2252,9 +2252,7 @@ window.NEW_GAMES = {
    "stayIn": true,
    "source": "Daly",
    "notes": [],
-   "links": [
-    "https://www.youtube.com/watch?v=P3_lkGM1FIc"
-   ],
+   "links": [],
    "order": 21,
    "unit": "April",
    "alsoFits": [],
@@ -2317,13 +2315,7 @@ window.NEW_GAMES = {
    "g34": "Jog-tag. 3–5 taggers. 60–90 second rounds. Soft two-finger or noodle tags. Rotate every round.",
    "g56": "Full speed with two-finger tags. Add one tactic (fake, safe-zone worth one use, or blob split). Students can referee a boundary.",
    "safetyTail": "No elimination: a sit is a stretch, a jail, a hospital, or a role swap, then back in. Freeze on the whistle. Watch a demo or clip before the first play if you have one.",
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=P3_lkGM1FIc",
-     "title": "Three animal-themed PE games",
-     "channel": "Daly Exercise"
-    }
-   ],
+   "videos": [],
    "sources": [],
    "videoNote": "Clips are demos. Our house rules still apply (no elimination, soft tag; dodgeballs stay on the Dodgeball page).",
    "suggestedMonth": "April",

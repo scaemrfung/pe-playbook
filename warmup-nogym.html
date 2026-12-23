@@ -7,7 +7,7 @@
   <meta name="description" content="Warm-up games for classroom, hallway, gym, and outside when the gym isn’t available or you need a quick start." />
   <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=9eee98e0" />
+  <link rel="stylesheet" href="styles.css?v=81ddd682" />
   <link rel="stylesheet" href="print.css?v=4161c3b0" media="print" />
   <style>
     .space-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; }
@@ -98,16 +98,16 @@
       <p class="meta" style="margin-top:-6px"><strong>No gym, no problem.</strong></p>
       <p>Quick warm-ups when the gym isn’t available, you’re stuck in a classroom or hallway, or you need a fast start before the main lesson. Games are tagged by <strong>Classroom</strong>, <strong>Gym</strong>, <strong>Outside</strong>, and <strong>Hallway</strong> — use the filters to match your space.</p>
       <p class="meta">Soft tags where possible. Prefer stay-in / no-elimination endings (freezes, role swaps, fitness side tasks, time limits) so nobody sits the period out. Follow your school’s safety rules.</p>
-      <p class="meta" style="margin-top:10px">Classroom, gym, outside, and hallway warm-ups in one list.</p>
       <label class="meta" for="warmup-q" style="display:block;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700">Find a warm-up</label>
       <p><input class="search" id="warmup-q" type="search" placeholder="Alphabet Soup, Bean Bag Relays, Chuck the Chicken…" style="width:min(520px,100%)" /></p>
       <p class="meta" style="margin-top:14px;margin-bottom:6px;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700">Space</p>
       <div class="filters" id="space-filters" role="group" aria-label="Filter by space"></div>
+      <div class="filters video-filter" id="wu-video-filter" role="group" aria-label="Video"><button type="button" class="vid-chip" aria-pressed="false">▶ Has video</button></div>
       <p class="meta" id="result-count"></p>
     </div>
     <div id="list"></div>
   </main>
-  <script src="chrome.js?v=b869e6e9"></script>
+  <script src="chrome.js?v=72f5f61c"></script>
   <script src="warmup-nogym-data.js?v=ce2a79fd"></script>
   <script>
     (function () {
@@ -117,7 +117,9 @@
       const filters = document.getElementById("space-filters");
       const countEl = document.getElementById("result-count");
       const SPACES = ["Any", "Classroom", "Gym", "Outside", "Hallway"];
-      let space = "Any";
+      let space = "Any", onlyVideo = false;
+      const vchip = document.querySelector("#wu-video-filter .vid-chip");
+      if (vchip) vchip.addEventListener("click", () => { onlyVideo = !onlyVideo; vchip.setAttribute("aria-pressed", String(onlyVideo)); vchip.classList.toggle("on", onlyVideo); draw(); });
 
       function labelSpace(s) {
         return s.charAt(0).toUpperCase() + s.slice(1);
@@ -170,6 +172,7 @@
         const term = ((q && q.value) || "").toLowerCase().trim();
         const list = games.filter((g) => {
           if (term && !hay(g).includes(term)) return false;
+          if (onlyVideo && !g.youtube) return false;
           if (space !== "Any") {
             const key = space.toLowerCase();
             if (!(g.space || []).includes(key)) return false;
@@ -180,7 +183,7 @@
           ? `${list.length} warm-up${list.length === 1 ? "" : "s"}`
           : "No matches.";
         box.innerHTML = list.map((g) => {
-          const tags = (g.space || []).map((s) => `<span class="space-tag">${labelSpace(s)}</span>`).join("");
+          const tags = (g.space || []).map((s) => `<span class="space-tag">${labelSpace(s)}</span>`).join("") + (g.youtube ? '<span class="space-tag vid-tag">▶ Video</span>' : "");
           const steps = (g.how || []).map((s) => `<li>${formatStep(s)}</li>`).join("");
           const vars = g.variations && g.variations.length
             ? `<h3>Variations</h3><ul class="clean">${g.variations.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>`

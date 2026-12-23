@@ -3,10 +3,13 @@
   "use strict";
   const box=document.getElementById("list"), q=document.getElementById("q");
   if (!box) return;
-  const entries=[...box.querySelectorAll(".bg-preview")].map(el=>({el, id:el.id, type:el.dataset.type, months:el.dataset.months.split("|"), hay:el.dataset.hay, url:el.dataset.card, pending:null, loaded:false}));
+  const entries=[...box.querySelectorAll(".bg-preview")].map(el=>({el, id:el.id, type:el.dataset.type, months:el.dataset.months.split("|"), hay:el.dataset.hay, url:el.dataset.card, video:el.dataset.video==="1", pending:null, loaded:false}));
   const types=[...new Map(entries.map(e=>[e.type,e.el.dataset.label])).entries()];
   const months=["September","October","November","December","January","February","March","April","May","June"];
-  let month=new URLSearchParams(location.search).get("month") || "all", type="all";
+  let month=new URLSearchParams(location.search).get("month") || "all", type="all", onlyVideo=new URLSearchParams(location.search).get("video")==="1";
+  const vchip=document.querySelector("#video-filter .vid-chip");
+  function setVideo(v){onlyVideo=v;if(vchip){vchip.setAttribute("aria-pressed",String(v));vchip.classList.toggle("on",v);}}
+  if(vchip){setVideo(onlyVideo);vchip.addEventListener("click",()=>{setVideo(!onlyVideo);apply();});}
   if (!months.includes(month)) month="all";
   q.value=new URLSearchParams(location.search).get("q") || "";
   function buttons(id, values, key, active, set) {
@@ -22,9 +25,9 @@
       if(!searchPending) searchPending=fetch("games-search.json?v="+String(window.SITE_UPDATED || "").replace(/\D/g, "")).then(r=>{if(!r.ok)throw Error("Search index failed");return r.json();}).then(hay=>{entries.forEach(e=>e.hay=hay[e.id] || e.hay);searchReady=true;apply();}).catch(()=>{document.getElementById("bg-count").textContent="Full-text search could not load. Name search and month/type filters still work.";searchPending=null;});
     }
     const term=q.value.trim().toLowerCase();let n=0;
-    entries.forEach(e=>{e.el.hidden=!!((type!=="all"&&e.type!==type)||(month!=="all"&&!e.months.includes(month))||(term&&!e.hay.includes(term)));if(!e.el.hidden)n++;});
+    entries.forEach(e=>{e.el.hidden=!!((onlyVideo&&!e.video)||(type!=="all"&&e.type!==type)||(month!=="all"&&!e.months.includes(month))||(term&&!e.hay.includes(term)));if(!e.el.hidden)n++;});
     document.getElementById("bg-count").textContent=n+" games";
-    const ps=document.getElementById("pair-stations");if(ps)ps.hidden=!!term||type!=="all"||month!=="all";
+    const ps=document.getElementById("pair-stations");if(ps)ps.hidden=!!term||type!=="all"||month!=="all"||onlyVideo;
     document.querySelectorAll("#game-index li[data-game]").forEach(li=>{const e=entries.find(e=>e.id===li.dataset.game);li.hidden=e.el.hidden;});
   }
   async function load(e) {
@@ -51,7 +54,7 @@
     let id;try{id=decodeURIComponent(location.hash.slice(1));}catch(err){return;}if(!id)return;
     const target=document.getElementById(id);if(!target)return;
     const e=entries.find(e=>e.el===target||e.el.contains(target));if(!e)return;
-    if(e.el.hidden){q.value="";month=type="all";document.querySelectorAll("#month-filters button,#type-filters button").forEach(b=>b.classList.toggle("on",b.dataset.value==="all"));apply();}
+    if(e.el.hidden){q.value="";month=type="all";setVideo(false);document.querySelectorAll("#month-filters button,#type-filters button").forEach(b=>b.classList.toggle("on",b.dataset.value==="all"));apply();}
     const card=await load(e);if(!card)return;
     card.classList.remove("collapsed");const t=document.getElementById(id);if(t){const d=t.closest("details");if(d)d.open=true;}card.scrollIntoView({block:"start"});
   }

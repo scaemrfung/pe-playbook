@@ -52,7 +52,7 @@ const sandbox = { console };
 sandbox.window = sandbox;
 vm.createContext(sandbox);
 for (const f of DATA_FILES) vm.runInContext(read(f), sandbox, { filename: f });
-for (const f of ["new-games-data.js", "weekly-plans-data.js", "dodgeball-data.js", "warmup-nogym-data.js", "game-homes.js"]) if (fs.existsSync(path.join(ROOT, f))) vm.runInContext(read(f), sandbox, { filename: f });
+for (const f of ["new-games-data.js", "weekly-plans-data.js", "dodgeball-data.js", "warmup-nogym-data.js", "game-homes.js", "youtube-data.js", "indigenous-data.js"]) if (fs.existsSync(path.join(ROOT, f))) vm.runInContext(read(f), sandbox, { filename: f });
 const W = sandbox;
 const SY = W.SCHOOL_YEAR;
 const fill = (s) => SY.fill(s);
@@ -210,6 +210,18 @@ BG_NAMES_ALL.forEach((g) => { [].concat(g.aka || [], (EXTRAS[g.name] || {}).aka 
 BG_NAMES_ALL.forEach((g) => { ANCHOR_CARD[gslug(g.name)] = gslug(g.name); }); // a card's own name always wins
 PEG_GAMES.forEach((h) => { if (!ANCHOR_CARD[gslug(h.name)]) ANCHOR_CARD[gslug(h.name)] = gslug(h.card); });
 const canon = (href) => { const [pg, a] = href.split("#"); return pg === "games.html" && ANCHOR_CARD[a] ? `${pg}#${ANCHOR_CARD[a]}` : href; };
+// Which game cards have a teaching video (tools/video-map.js): month lessons, month tables and weekly plans show "▶ Video".
+const VMAP = require("./video-map.js")({ W, gslug, canon: (h) => canon(h) });
+const vidLink = (v, name) => ` <a class="vid-link no-print" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Video: ${esc(name)}" title="${esc(v.title || "Video")}">▶ Video</a>`;
+/** After each game link that has a teaching video, add a small "▶ Video" link (first mention of each game only). */
+function addVideoLinks(html, seen) {
+  return String(html).replace(/<a href="((?:games|new-games|warmup-nogym|dodgeball|indigenous)\.html#[^"]+)">([^<]*)<\/a>/g, (all, href, text) => {
+    const v = VMAP.forHref(href);
+    if (!v || seen.has(v.url)) return all;
+    seen.add(v.url);
+    return all + vidLink(v, text);
+  });
+}
 const anchorOk = (href) => { const [pg, a] = href.split("#"); return !ANCHORS[pg] || ANCHORS[pg].has(a); };
 
 /* Every game title a lesson can mention -> where its card is (Big-Group card, or the home page for
@@ -268,8 +280,8 @@ function bandSpans(obj, sep) {
 function outcomesBlock(name) {
   const u = UNIT[name];
   if (!u) return "";
-  return `<div class="panel outcomes">
-      <h2>Outcomes and assessment</h2>
+  return `<details class="panel outcomes fold" id="outcomes">
+      <summary><h2>Outcomes and assessment</h2> <span class="fold-count">Grades 1–2 / 3–4 / 5–6 · how to assess</span></summary>
       <p class="meta"><strong>Alberta PEW organizing ideas:</strong> ${u.oi.join(" · ")}</p>
       <p>${u.why}</p>
       <div class="out-grid">
@@ -284,7 +296,7 @@ function outcomesBlock(name) {
       </table>
       <p class="meta no-print"><a href="outcomes.html?month=${name}#month-assessment">${name} rubric (K–2 and 3–6)</a>${u.assessmentPdf ? ` · <a href="${u.assessmentPdf}">${name} assessment (PDF)</a>` : ""} · <a href="rubric.html">Sample rubric and comment stems</a></p>
       <p class="note">Outcomes follow Physical Education and Wellness K–6 (LearnAlberta, current curriculum). Match report-card comments to the learning outcome on LearnAlberta. Do not rank fitness scores.</p>
-    </div>`;
+    </details>`;
 }
 
 function gradePicker(m) {
@@ -321,6 +333,7 @@ function schoolWeeks(name) {
 /* Games each month page's lessons mention (after linking): month -> [{ lesson, href, title }] */
 const LESSON_REFS = {};
 function lessonCard(L, id, wlabel, planMonth, calW, pageMonth) {
+  const vseen = new Set();
   const link = (html, isGame) => {
     let h = isGame ? linkGameText(html) : html;
     h = autoLinkMentions(h, rowLinks(h));
@@ -334,7 +347,7 @@ function lessonCard(L, id, wlabel, planMonth, calW, pageMonth) {
       (LESSON_REFS[pageMonth] = LESSON_REFS[pageMonth] || []).push({ lesson: id, href, title: text });
       return all;
     });
-    return h;
+    return addVideoLinks(h, vseen);
   };
   const key = `${planMonth}-${L.w}-${L.c}`;
   const o = LO[key];
@@ -359,6 +372,10 @@ function lessonCard(L, id, wlabel, planMonth, calW, pageMonth) {
 
 /* Month page sections: one per school week that starts in this month (W1, W2, …),
    each with the lessons that week teaches, then any unscheduled extra sets. */
+// Weekly plans by the Monday of their school week (weekly-plans-data.js) -> "Open weekly plan →" on the month page
+const mondayOf = (iso) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
+const PLAN_BY_MONDAY = {};
+(W.WEEKLY_PLANS || []).forEach((p) => { if (p.week && !PLAN_BY_MONDAY[p.week]) PLAN_BY_MONDAY[p.week] = p; });
 const WEEK_LESSONS = {}; // month page -> calendar week -> [[class, title]] (homepage "This week" links)
 const LESSON_REF = {}; // "October-1-2" (plan month-week-class) -> where that lesson is on the site
 const MONTHS_ORDER_IDX = (n) => months.findIndex((x) => x.name === n);
@@ -378,6 +395,8 @@ function monthSections(m) {
     const dates = ws.map((x) => x.range + (x.note ? " · " + x.note : "") + (x.planNote ? " · " + x.planNote : "")).join(" + ") + from;
     const aliases = ws.slice(1).map((x) => `<span id="week-${x.w}" class="anchor-alias"></span>`).join("");
     html += `<h2 class="week-title" id="week-${first.w}" data-week="${first.w}">${aliases}${name} <span class="plan-week">${tag}</span><span class="week-dates">${dates}</span></h2>`;
+    const plans = ws.map((x) => PLAN_BY_MONDAY[mondayOf(x.start)]).filter(Boolean);
+    if (plans.length) html += `<p class="wk-open no-print">${plans.map((p) => `<a href="weekly-plans.html#week-${esc(p.week)}">Open weekly plan${plans.length > 1 ? ` (${esc(String(p.title).split(" · ")[0])})` : ""} →</a>`).join(" · ")}</p>`;
     if (g.startup) return;
     (PLAN[`${g.planMonth}-${g.planW}`] || []).forEach((L) => { count++;
       ((WEEK_LESSONS[m.name] = WEEK_LESSONS[m.name] || {})[first.w] = WEEK_LESSONS[m.name][first.w] || []).push([L.c, strip(fill(L.title))]);
@@ -398,7 +417,7 @@ function renderMonth(m) {
   const nav = months.map((x) =>
     `<a href="${monthFile(x.name)}" class="${x.name === m.name ? "active" : ""}"${x.name === m.name ? ' aria-current="page"' : ""}>${x.name.slice(0, 3)}</a>`
   ).join(" · ");
-  let missingBands = 0;
+  let missingBands = 0, withVideo = 0;
   const sec = monthSections(m);
   const lessons = sec.html;
 
@@ -428,7 +447,9 @@ function renderMonth(m) {
       missingBands++;
       bands = BANDS.map(([k]) => `<span class="band" data-band="${k}">No grade notes for this game yet — adjust pace, space and number of taggers.</span>`).join("");
     }
-    return `<tr><td><strong><a href="${gameHref(r[0])}">${r[0]}</a></strong></td><td>${r[2]}</td><td class="bands-cell">${bands}</td><td>${out}</td></tr>`;
+    const tv = VMAP.forHref(gameHref(r[0]));
+    if (tv) withVideo++;
+    return `<tr><td><strong><a href="${gameHref(r[0])}">${r[0]}</a></strong>${tv ? vidLink(tv, r[0]) : ""}</td><td>${r[2]}</td><td class="bands-cell">${bands}</td><td>${out}</td></tr>`;
   });
 
   // January (Basketball): suggested games from New Games (Mr. Fung, Dec 20, 2026). These stay on New Games;
@@ -448,13 +469,17 @@ function renderMonth(m) {
   const suggested = SUGGESTED_GAMES[m.name] || [];
   suggested.forEach(([id]) => { if (!ANCHORS["new-games.html"].has(id) && !NG_ALIASES.has(id)) warnings.push(`${m.name}: suggested game #${id} has no New Games card`); });
   const suggestedBlock = suggested.length ? `
-      <div class="panel" id="suggested-games">
-        <h2>Suggested games to play</h2>
+      <details class="panel fold" id="suggested-games">
+        <summary><h2>Suggested games to play</h2> <span class="fold-count">${suggested.length} New Games, all with videos</span></summary>
         <p class="note">More basketball games for this unit, from <a href="new-games.html?view=month">New Games</a>. Open a game for set-up, equipment and how to play.</p>
         <ul class="clean">
-          ${suggested.map(([id, name, d]) => `<li><a href="new-games.html#${id}">${name}</a> — ${d}</li>`).join("\n          ")}
+          ${suggested.map(([id, name, d]) => { const v = VMAP.forHref(`new-games.html#${id}`); return `<li><a href="new-games.html#${id}">${name}</a>${v ? vidLink(v, name) : ""} — ${d}</li>`; }).join("\n          ")}
         </ul>
-      </div>` : "";
+      </details>` : "";
+  // Sticky week jump bar (Mr. Fung, Dec 23 2026): straight to any week's lessons on phone or desktop.
+  const jumpWeeks = [];
+  sec.html.replace(/<h2 class="week-title" id="(week-\d+|extra-\d+)"[^>]*>(?:<span[^>]*><\/span>)*([^<]*)/g, (all, id, label) => { jumpWeeks.push([id, id.startsWith("extra") ? "Extra" : "W" + id.split("-")[1], label.trim()]); return all; });
+  const weekJump = `<nav class="week-jump no-print" aria-label="Jump to a week"><span class="week-jump-label">Jump to</span>${jumpWeeks.map(([id, short, label]) => `<a href="#${id}" title="${esc(label)}">${short}</a>`).join("")}<a href="#month-games" class="wj-more">Games</a></nav>`;
   const content = `
       <div class="month-head">
         <p class="note month-nav">${nav}</p>
@@ -467,6 +492,7 @@ function renderMonth(m) {
         ${schoolWeeks(m.name)}
       </div>
       <noscript><p class="note noscript-note">JavaScript is off, so the grade picker and sidebar are not available. Everything below is shown for all grade bands (1–2 / 3–4 / 5–6) and prints as-is.</p></noscript>
+      ${weekJump}
       ${gradePicker(m)}
       ${outcomesBlock(m.name)}
       <div class="clock">
@@ -475,8 +501,8 @@ function renderMonth(m) {
         <div><b>16–25 min</b>Big-group game</div>
         <div><b>25–30 min</b>Cool-down</div>
       </div>
-      <div class="panel" id="month-games">
-        <h2>Big-group games this month</h2>
+      <details class="panel fold" id="month-games">
+        <summary><h2>Big-group games this month</h2> <span class="fold-count">${rows.length} Big-Group games for this unit${withVideo === rows.length ? ", all with videos" : ` · ${withVideo} with videos`}</span></summary>
         <p class="note">${rows.length} games picked for this month\u2019s lessons. Any other game a lesson uses is linked to its card. These are the 30-minute classroom versions. Simplify for Grades 1–2: walk more, fewer taggers, skip grabbing games until Grade 3+. This table shows 2–3 look-fors per game. Open the game card for all seven PEW outcomes.</p>
         <div class="table-scroll">
         <table class="games">
@@ -487,7 +513,7 @@ function renderMonth(m) {
         </table>
         </div>
         <p class="meta see-all no-print"><a href="games.html?month=${m.name}">See all Big-Group games →</a></p>
-      </div>${suggestedBlock}
+      </details>${suggestedBlock}
       ${lessons}
     `;
   return { content, games: rows.length, missingBands, lessons: sec.count };
@@ -869,7 +895,7 @@ report.push(`build-only video index: ${VID.data.count} videos from ${VID.data.oc
 const BG_DETAILS = [].concat(W.GAME_DETAILS || [], W.K2_DETAILS || [], W.G36_DETAILS || [], W.SKILL_DETAILS || [], W.BG30_DETAILS || [], W.PEG_DETAILS || []);
 const BG_LIST = [];
 { const seenBg = new Set(); BG_DETAILS.forEach((g) => { if (g && g.name && !seenBg.has(g.name)) { seenBg.add(g.name); BG_LIST.push(g); } }); }
-const COUNTS = { bg: BG_LIST.length, ng: ((W.NEW_GAMES && W.NEW_GAMES.games) || []).length, wu: (W.WARMUP_NOGYM_GAMES || []).length, db: (W.DODGE_GAMES || []).length };
+const COUNTS = { bg: BG_LIST.length, ng: ((W.NEW_GAMES && W.NEW_GAMES.games) || []).length, wu: (W.WARMUP_NOGYM_GAMES || []).length, db: (W.DODGE_GAMES || []).length, in: (W.INDIGENOUS_GAMES || []).length };
 function fillCounts(html) {
   return html.replace(/<!--count:(\w+)-->[\s\S]*?<!--\/count-->/g, (m, k) => `<!--count:${k}-->${COUNTS[k]}<!--/count-->`);
 }
@@ -887,16 +913,16 @@ const digest = text => require("crypto").createHash("md5").update(text).digest("
 const previews = LIB.entries.map(g => {
   const f = `game-cards/${g.id}.html`; outputs[f] = g.html;
   const ids = [...g.html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]).filter(id=>id!==g.id);
-  return `<article class="gcard bg-preview" id="${esc(g.id)}" data-type="${g.type}" data-label="${esc(g.label)}" data-months="${esc(g.months.join("|"))}" data-hay="${esc([g.name,g.label,g.equipment,oldNames(g.name).join(" ")].join(" ").toLowerCase())}" data-card="${f}?v=${digest(g.html)}">
+  return `<article class="gcard bg-preview" id="${esc(g.id)}" data-type="${g.type}" data-label="${esc(g.label)}" data-months="${esc(g.months.join("|"))}" data-hay="${esc([g.name,g.label,g.equipment,oldNames(g.name).join(" ")].join(" ").toLowerCase())}" data-card="${f}?v=${digest(g.html)}"${VMAP.forHref(`games.html#${g.id}`) ? ' data-video="1"' : ""}>
     ${[...new Set(ids)].map(id=>`<span id="${esc(id)}"></span>`).join("")}
     <div class="ghead"><h2>${g.number}. ${g.name}</h2><span class="src">${g.label}</span></div>
     <p>${g.summary}</p><p class="meta"><strong>Equipment:</strong> ${g.equipment}</p>
     <button type="button" class="btn-primary load-game">Open card<span class="sr-only"> for ${esc(g.name)}</span></button></article>`;
 }).join("\n");
 let bgPage=read("games.html").replace(/(<!-- biggroup:start -->)[\s\S]*?(<!-- biggroup:end -->)/, (_,a,b)=>a+previews+LIB.stations+b);
-bgPage=bgPage.replace(/<div id="game-index">[\s\S]*?<\/div>/, `<div id="game-index"><ol class="jump-list">${LIB.entries.map(g=>`<li data-game="${g.id}"><a href="#${g.id}">${g.number}. ${g.name}</a></li>`).join("")}</ol></div>`);
+bgPage=bgPage.replace(/<div id="game-index">[\s\S]*?<\/div>/, `<div id="game-index"><ol class="jump-list numbered">${LIB.entries.map(g=>`<li data-game="${g.id}"><a href="#${g.id}">${g.number}. ${g.name}</a></li>`).join("")}</ol></div>`);
 outputs["games.html"]=withStaticNav(bgPage,"games.html");
-let bgAll=bgPage.replace(/(<!-- biggroup:start -->)[\s\S]*?(<!-- biggroup:end -->)/,(_,a,b)=>a+LIB.entries.map(g=>g.html.replace(/gcard collapsed/g,"gcard")).join("\n")+LIB.stations+b).replace(/<script src="games\.js[^>]*><\/script>/g,"").replace(/<h1([^>]*)>Big-Group Games<\/h1>/,'<h1$1>Big-Group Games — all full cards</h1>').replace('All full cards (also works without JavaScript)','Back to the fast game list').replace('href="games-all.html"','href="games.html"').replace('Open a card to load its teaching details.','All cards below are ready to read and print.');
+let bgAll=bgPage.replace(/(<!-- biggroup:start -->)[\s\S]*?(<!-- biggroup:end -->)/,(_,a,b)=>a+LIB.entries.map(g=>g.html.replace(/gcard collapsed/g,"gcard")).join("\n")+LIB.stations+b).replace(/<script src="games\.js[^>]*><\/script>/g,"").replace(/<h1([^>]*)>Big-Group Games<\/h1>/,'<h1$1>Big-Group Games — all full cards</h1><p class="meta back-links no-print"><a href="games-hub.html">← Games Hub</a> · <a href="games.html">Big-Group Games</a> · <a href="new-games.html">New Games</a></p>').replace('All full cards (also works without JavaScript)','Back to the fast game list').replace('href="games-all.html"','href="games.html"').replace('Open a card to load its teaching details.','All cards below are ready to read and print.');
 // This static fallback needs no card controls. Full details remain visible on phones.
 bgAll=bgAll.replace(/<div class="gsum">[\s\S]*?<\/div>/g,"").replace(/<div id="game-filters">[\s\S]*?<details class="gindex"/, '<details class="gindex"');
 outputs["games-all.html"]=withStaticNav(bgAll,"games-all.html");
@@ -923,6 +949,8 @@ SY.peWeekList().forEach(w=> {
  const picks=JSON.parse(read("games-of-the-week.json")).picks[w.month][String(w.w)];
  SEARCH.push([`Week ${w.schoolWeek} · ${w.range} · ${w.month}`,"g",`week-${w.schoolWeek}`,[w.month,w.unit, ...Object.values(picks).flat().map(p=>p[0])].filter(Boolean).join(" ")]);
 });
+{ const PG = { b: "games.html", n: "new-games.html", w: "warmup-nogym.html", d: "dodgeball.html", i: "indigenous.html" };
+  SEARCH.forEach((e) => { if (PG[e[1]] && VMAP.forHref(`${PG[e[1]]}#${e[2]}`)) { while (e.length < 4) e.push(""); e[4] = 1; } }); }
 outputs["games-search.json"] = JSON.stringify(Object.fromEntries(LIB.entries.map(g=>[g.id,g.hay])));
 outputs["search-index.js"] = `/* Generated by tools/build.js — do not edit by hand. [title, page (b=Big-Group, n=New, w=Warm Up, d=Dodgeball, k=Kindergarten, i=Indigenous, g=Games of the Week), anchor, other names] */\nwindow.GAME_INDEX = [\n${SEARCH.map((e) => JSON.stringify(e)).join(",\n")}\n];\n`;
 report.push(`search-index.js: ${SEARCH.length} games (${(outputs["search-index.js"].length / 1024).toFixed(1)} KB)`);
@@ -972,7 +1000,7 @@ function fillDownloads(html) {
 
 // Weekly plans page: games-only view of each Word plan (tools/weekly-view.js). No outcome or assessment
 // sections, and no separate "links used this week" list: each link is on its game's card.
-const WEEKLY = require("./weekly-view.js")({ ROOT, W, DETAILS, ALIASES, gameHref, gslug, esc, PLANS });
+const WEEKLY = require("./weekly-view.js")({ ROOT, W, DETAILS, ALIASES, gameHref, gslug, esc, PLANS, VMAP });
 report.push(WEEKLY.report);
 WEEKLY.warnings.forEach((w) => warnings.push(w));
 

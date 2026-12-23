@@ -220,7 +220,8 @@
     esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); },
     href(e) { return SEARCH_PAGES[e[1]][0] + "#" + e[2]; },
     rowHtml(e) {
-      return `<a class="sr-row" href="${PESearch.href(e)}"><span class="sr-title">${PESearch.esc(e[0])}</span><span class="sr-badge sr-${e[1]}">${SEARCH_PAGES[e[1]][1]}</span></a>`;
+      // e[4] = 1: the game has a teaching video (▶)
+      return `<a class="sr-row" href="${PESearch.href(e)}"><span class="sr-title">${e[4] ? '<span class="sr-vid" title="Has a video" aria-label="Has a video">▶</span> ' : ""}${PESearch.esc(e[0])}</span><span class="sr-badge sr-${e[1]}">${SEARCH_PAGES[e[1]][1]}</span></a>`;
     },
   });
   function wireSearch(form) {
@@ -274,12 +275,13 @@
     <nav class="mobile-nav" aria-label="Mobile">
       ${NAV.map(([h, l]) => `<a href="${navHref(h)}"${g === h ? ' class="active" aria-current="page"' : ""}>${l}</a>`).join("")}
     </nav>
+    <nav class="mobile-nav mobile-months" aria-label="Months"><span class="mobile-months-label">Month</span>${MONTHS.map(([n]) => `<a href="${monthFile(n)}"${pageMonth() === n.toLowerCase() ? ' class="active" aria-current="page"' : ""}>${n.slice(0, 3)}</a>`).join("")}</nav>
     ${sub ? `<nav class="mobile-nav mobile-subnav" aria-label="${NAV.find(([h]) => h === g)[1]} menu">${sub.map(([h, l]) => `<a href="${h}"${f === h ? ' class="active" aria-current="page"' : ""}>${l}</a>`).join("")}</nav>` : ""}</details>`;
   }
 
   /* "Updated … MT" stamp: SITE_UPDATED is baked in at commit time (run tools/bake-updated.sh
      before committing), so pages make no GitHub API calls. Empty → page Last-Modified date. */
-  const SITE_UPDATED = "2026-12-23T01:12:50Z";
+  const SITE_UPDATED = "2026-12-23T21:10:52Z";
   window.SITE_UPDATED = SITE_UPDATED;
   (function () {
     var ver = String(SITE_UPDATED || "").replace(/\D/g, "");
@@ -356,6 +358,30 @@
     const menu = document.getElementById("mobile-menu");
     if (menu) menu.addEventListener("keydown", e => { if (e.key === "Escape") { menu.open = false; menu.querySelector("summary").focus(); } });
     ensureUpdatedStamp();
+    backToTop();
+  }
+  /* Floating "Back to top" button on long pages (shows after scrolling down about two screens). */
+  function backToTop() {
+    if (document.getElementById("back-top")) return;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.id = "back-top";
+    b.className = "back-top no-print";
+    b.hidden = true;
+    b.setAttribute("aria-label", "Back to top");
+    b.innerHTML = '<span aria-hidden="true">↑</span> Top';
+    b.addEventListener("click", () => { window.scrollTo({ top: 0, behavior: "smooth" }); const t = document.querySelector(".topbar a, a"); if (t) t.focus({ preventScroll: true }); });
+    document.body.appendChild(b);
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const long = document.documentElement.scrollHeight > window.innerHeight * 3;
+      b.hidden = !(long && window.pageYOffset > window.innerHeight * 1.5);
+      const tf = document.querySelector(".to-filters:not([hidden])");
+      b.classList.toggle("raised", !!tf);
+    };
+    window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
   }
 
   if (document.readyState === "loading") {

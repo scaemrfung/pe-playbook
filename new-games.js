@@ -98,7 +98,7 @@
       }).join(" · ") + "</p>" : "");
     var gradeLine = '<p class="meta ng-fit"><strong>Grades:</strong> ' + esc(g.grades) + (g.gradesFrom === "doc" ? "" : " (est.)") +
       (g.bestBand ? " · <strong>Best fit:</strong> " + esc(bestFitText(g)) : "") + "</p>";
-    return '<article class="gcard ng-card' + (open ? " ng-open" : "") + '" id="' + esc(g.id) + '" data-unit="' + esc(g.suggestedMonth || g.unit) + '" data-type="' + esc(g.typeLabel || typeLabel(g.section)) + '" data-band="' + esc(g.bestBand || "") + '" data-bands="' + esc(bandsOf(g).join(" ")) + '" data-hay="' + esc(hay) + '">' +
+    return '<article class="gcard ng-card' + (open ? " ng-open" : "") + '"' + (vids.some(function (v) { return /youtu/.test(v.url || ""); }) ? ' data-video="1"' : "") + ' id="' + esc(g.id) + '" data-unit="' + esc(g.suggestedMonth || g.unit) + '" data-type="' + esc(g.typeLabel || typeLabel(g.section)) + '" data-band="' + esc(g.bestBand || "") + '" data-bands="' + esc(bandsOf(g).join(" ")) + '" data-hay="' + esc(hay) + '">' +
       (g.aliases || []).map(function (x) { return '<span id="' + esc(x) + '"></span>'; }).join("") +
       '<div class="ng-top">' +
       '<div class="ghead"><h3>' + (opts.num ? esc(opts.num) + ". " : "") + esc(g.name) + "</h3>" +
@@ -342,7 +342,10 @@
     var count = document.getElementById("ng-count");
     if (!tools) return;
     tools.hidden = false;
-    var unit = "all", type = "all", band = "all";
+    var unit = "all", type = "all", band = "all", onlyVideo = false;
+    var vchip = document.querySelector("#ng-video-filter .vid-chip");
+    function setVideo(v) { onlyVideo = v; if (vchip) { vchip.setAttribute("aria-pressed", String(v)); vchip.classList.toggle("on", v); } }
+    if (vchip) vchip.addEventListener("click", function () { setVideo(!onlyVideo); apply(); });
     var gbox = document.getElementById("ng-grade-filters");
     if (gbox) gbox.innerHTML = '<button type="button" data-band="all" class="on">All grades</button>' +
       BANDS.map(function (b) { return '<button type="button" data-band="' + esc(b) + '">Gr ' + esc(b) + "</button>"; }).join("");
@@ -357,14 +360,15 @@
         return '<button type="button" data-unit="' + esc(u.month) + '">' + esc(unitLabel(u)) + "</button>";
       }).join("");
     function apply() {
-      if (data.partial && ((q.value || "").trim() || unit !== "all" || type !== "all" || band !== "all")) { ensureFull(apply); return; }
+      if (data.partial && ((q.value || "").trim() || unit !== "all" || type !== "all" || band !== "all" || onlyVideo)) { ensureFull(apply); return; }
       var term = (q.value || "").toLowerCase().trim();
-      var filtering = term || unit !== "all" || type !== "all" || band !== "all";
+      var filtering = term || unit !== "all" || type !== "all" || band !== "all" || onlyVideo;
       var shown = 0;
       var seen = {};
       el.querySelectorAll(".ng-card").forEach(function (c) {
         var ok = (!term || c.getAttribute("data-hay").indexOf(term) >= 0) && (unit === "all" || c.getAttribute("data-unit") === unit) && (type === "all" || c.getAttribute("data-type") === type) &&
-          (band === "all" || (" " + (c.getAttribute("data-bands") || "") + " ").indexOf(" " + band + " ") >= 0);
+          (band === "all" || (" " + (c.getAttribute("data-bands") || "") + " ").indexOf(" " + band + " ") >= 0) &&
+          (!onlyVideo || c.getAttribute("data-video") === "1");
         c.hidden = !ok;
         if (ok && !seen[c.id]) { seen[c.id] = 1; shown++; }
       });
@@ -434,7 +438,7 @@
       if (!t) return;
       var c = t.classList.contains("ng-card") ? t : t.closest(".ng-card");
       if (!c) return;
-      if (c.hidden) { q.value = ""; unit = type = band = "all"; [box, tbox, gbox].forEach(function (x) { if (x) x.querySelectorAll("button").forEach(function (y, i) { y.classList.toggle("on", i === 0); }); }); apply(); }
+      if (c.hidden) { q.value = ""; unit = type = band = "all"; setVideo(false); [box, tbox, gbox].forEach(function (x) { if (x) x.querySelectorAll("button").forEach(function (y, i) { y.classList.toggle("on", i === 0); }); }); apply(); }
       setOpen(c, true);
       for (var d = c.parentElement; d; d = d.parentElement) if (d.tagName === "DETAILS") d.open = true;
       var pd = t.closest("details.peg");

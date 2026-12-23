@@ -1174,3 +1174,63 @@ table.k-sheet td:last-child { min-width: 90px; }
 .gotw-term-links { display:block; font-size:.9rem; margin:8px 0; }
 .dl-row:has(.gotw-term-links) { flex-wrap:wrap; }
 .dl-row .gotw-term-links { flex:1 1 100%; }
+
+/* ==== Dec 23 2026: simpler navigation (Mr. Fung) ==== */
+:root { --head-h: 64px; --jump-h: 0px; }
+body[data-page="month"] { --jump-h: 56px; }
+/* jump links land below the sticky header (and the month week bar) */
+[id] { scroll-margin-top: calc(var(--head-h) + var(--jump-h) + 16px); }
+.week-title { scroll-margin-top: calc(var(--head-h) + var(--jump-h) + 16px); }
+.gotw-week { scroll-margin-top: calc(var(--head-h) + var(--jump-h) + 16px); }
+/* folded month panels: Outcomes, Big-group games, Suggested games */
+details.fold > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; min-height: 44px; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary h2 { margin: 0; display: inline; }
+details.fold > summary h2::before { content: "▸"; display: inline-block; width: 1.1em; color: var(--green); transition: transform .15s; }
+details.fold[open] > summary h2::before { transform: rotate(90deg); }
+details.fold > summary .fold-count { color: var(--muted); font-size: .9rem; }
+details.fold[open] > summary { margin-bottom: 10px; }
+/* sticky week jump bar on month pages */
+.week-jump { position: sticky; top: var(--head-h); z-index: 30; display: flex; gap: 6px; align-items: center; overflow-x: auto; margin: 12px 0; padding: 6px 8px; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 12px; scrollbar-width: thin; }
+.week-jump-label { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 0 4px; flex-shrink: 0; }
+.week-jump a { flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 40px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--navy); font-weight: 700; text-decoration: none; }
+.week-jump a:hover, .week-jump a:focus { background: var(--navy-lt, #e6ecf5); }
+.week-jump a.wj-more { font-weight: 600; color: var(--muted); }
+.wk-open { margin: -4px 0 12px; }
+.wk-open a { font-weight: 700; }
+/* "▶ Video" link beside a game */
+a.vid-link { display: inline-block; margin-left: 4px; padding: 1px 8px; border-radius: 999px; background: #fde8e6; color: #9b1c12; font-size: .78rem; font-weight: 700; text-decoration: none; white-space: nowrap; vertical-align: baseline; }
+a.vid-link:hover, a.vid-link:focus { background: #f9cfca; text-decoration: none; }
+.vid-tag { background: #fde8e6 !important; color: #9b1c12 !important; }
+.sr-vid { color: #b3261e; font-size: .8em; }
+/* "Has video" chip */
+.video-filter { margin-top: 4px; }
+.filters button.vid-chip.on { background: #b3261e; border-color: #b3261e; color: #fff; }
+/* Back to top */
+.back-top { position: fixed; right: 14px; bottom: 16px; z-index: 45; border: 0; border-radius: 999px; min-height: 44px; padding: 0 16px; background: var(--green); color: var(--primary-fg, #fff); font: inherit; font-weight: 700; font-size: .9rem; box-shadow: 0 6px 18px rgba(0,0,0,.22); cursor: pointer; }
+.back-top.raised { bottom: 72px; }
+.back-top[hidden] { display: none; }
+.back-links { margin: 4px 0 10px; }
+/* phone menu: months under Month */
+.mobile-months { align-items: center; }
+.mobile-months-label { flex-basis: 100%; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.mobile-nav a.active { background: var(--green-lt); color: var(--green); border-color: var(--green); font-weight: 700; }
+/* Weekly plans: Pick a week grouped by month */
+.wk-months { display: grid; gap: 10px 24px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.wk-month h3 { margin: 4px 0 4px; font-size: .95rem; color: var(--navy); }
+.wk-month .wk-week-list { flex-direction: column; gap: 4px; }
+/* comfortable tap targets on phones (44 px) */
+@media screen and (max-width: 980px) {
+  .filters button { min-height: 44px; padding: 8px 14px; }
+  .month-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; }
+  .week-jump a { min-height: 44px; }
+  .wk-week-list a, .school-weeks li a { display: inline-flex; align-items: center; min-height: 44px; }
+  .gindex > summary, details.fold > summary { min-height: 44px; display: flex; align-items: center; }
+  .mobile-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+@media print { .week-jump, .back-top, .vid-link, .wk-open { display: none !important; } details.fold > summary h2::before { content: none; } }
+
+nav.week-jump { flex-wrap: nowrap; width: auto; }
+nav.week-jump a { margin-left: 0; }
+body[data-page="month"] { --jump-h: 62px; }
+@media screen and (max-width: 600px) { .week-jump-label { display: none; } nav.week-jump { gap: 5px; padding: 6px; } .week-jump a { padding: 0 9px; } }

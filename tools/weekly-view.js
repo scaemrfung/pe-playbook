@@ -68,7 +68,7 @@ function readDocx(file) {
 }
 
 // --------------------------------------------------------------- the module
-module.exports = function weeklyView({ ROOT, W, DETAILS, ALIASES, gameHref, gslug, esc, PLANS }) {
+module.exports = function weeklyView({ ROOT, W, DETAILS, ALIASES, gameHref, gslug, esc, PLANS, VMAP }) {
   const warnings = [];
   const SIDE = path.join(ROOT, "weekly-plans-links.json");
   const SIDECAR = fs.existsSync(SIDE) ? JSON.parse(fs.readFileSync(SIDE, "utf8")) : {};
@@ -323,8 +323,12 @@ module.exports = function weeklyView({ ROOT, W, DETAILS, ALIASES, gameHref, gslu
       if (links.length) body += `<p class="wk-links"><strong>Links:</strong> ${links.map((l) => linkA({ text: l.text, url: toSite(l.url) })).join(" · ")}</p>`;
       if (first && c) { shownAt.set(g.name, anchor); shownDay.set(g.name, dayLabel); }
       const kinds = [...new Set(rows.map((r) => SLOT_LABEL[r.kind] || r.kind))].join(" · ");
+      // "▶ Video" beside the game name (Dec 2026: every weekly-plan game has a video to teach it): the plan's own clip, else the card's
+      const ytl = links.find((l) => /youtube\.com\/(watch|shorts)|youtu\.be\//.test(l.url));
+      const vid = ytl ? { url: ytl.url, title: ytl.text } : (c && c.href && VMAP ? VMAP.forHref(c.href) : null);
+      const vidA = vid ? ` <a class="vid-link no-print" href="${esc(vid.url)}" target="_blank" rel="noopener" aria-label="Video: ${esc(g.name)}" title="${esc(vid.title || "Video")}">▶ Video</a>` : "";
       return `<article class="wk-game" id="${esc(anchor)}">
-            <div class="wk-game-head"><h4>${c ? `<a href="${esc(c.href)}">${esc(g.name)}</a>` : esc(g.name)}</h4>${kinds ? `<span class="wk-slot">${esc(kinds)}</span>` : ""}</div>
+            <div class="wk-game-head"><h4>${c ? `<a href="${esc(c.href)}">${esc(g.name)}</a>` : esc(g.name)}${vidA}</h4>${kinds ? `<span class="wk-slot">${esc(kinds)}</span>` : ""}</div>
             ${body}
           </article>`;
     };
@@ -391,12 +395,18 @@ module.exports = function weeklyView({ ROOT, W, DETAILS, ALIASES, gameHref, gslu
     warnings.push(`weekly plan ${p.week}: missing file ${p.file}`);
     return null;
   }).filter(Boolean);
-  const list = weeks.map(({ p }) => `<li><a href="#week-${esc(p.week)}">${esc(p.title)}</a></li>`).join("\n          ");
+  // "Pick a week", grouped by month (a week that spans two months is filed under the month it starts in)
+  const groups = [];
+  weeks.forEach(({ p }) => { const m = String(p.month || "").trim() || "Other"; let g = groups.find((x) => x.m === m); if (!g) groups.push(g = { m, items: [] }); g.items.push(p); });
+  const list = groups.map((g) => `<div class="wk-month"><h3>${esc(g.m)}</h3>
+          <ul class="clean wk-week-list">
+            ${g.items.map((p) => `<li><a href="#week-${esc(p.week)}">${esc(p.title)}</a></li>`).join("\n            ")}
+          </ul></div>`).join("\n          ");
   const html = `<nav class="panel wk-index no-print" aria-label="Pick a week">
         <h2>Pick a week</h2>
-        <ul class="clean wk-week-list">
+        <div class="wk-months">
           ${list}
-        </ul>
+        </div>
       </nav>
       ${weeks.map((w) => w.r.html).join("\n      ")}`;
   return { html, warnings, report: `weekly-plans.html: ${weeks.length} weeks, ${weeks.reduce((a, w) => a + w.r.games, 0)} game cards (games only, links on each card)` };

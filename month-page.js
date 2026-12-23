@@ -132,3 +132,21 @@
     });
   }
 })();
+
+/* Folded panels (Outcomes, Big-group games, Suggested games): open the one a link points to, and print everything. */
+(function () {
+  function openHash() {
+    var id = "";
+    try { id = decodeURIComponent((location.hash || "").slice(1)); } catch (e) { return; }
+    var t = id && document.getElementById(id);
+    if (!t) return;
+    var d = t.matches("details.fold") ? t : t.closest("details.fold");
+    if (d && !d.open) { d.open = true; t.scrollIntoView({ block: "start" }); }
+  }
+  window.addEventListener("hashchange", openHash);
+  openHash();
+  var opened = [];
+  window.addEventListener("beforeprint", function () { opened = []; document.querySelectorAll("details.fold:not([open])").forEach(function (d) { d.open = true; opened.push(d); }); });
+  window.addEventListener("afterprint", function () { opened.forEach(function (d) { d.open = false; }); opened = []; });
+})();
+
